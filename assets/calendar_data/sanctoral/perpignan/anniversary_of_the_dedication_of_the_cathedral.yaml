@@ -1,0 +1,11 @@
+# Source du rang : calendrier du diocèse de Perpignan-Elne sur GCatholic
+# (https://gcatholic.org/calendar/2026/FR-perp0-fr) : « Anniversaire de la Dédicace
+# de la Cathédrale », fête. Textes : commun de la dédicace.
+celebration:
+  title: Dédicace de la cathédrale Saint-Jean-Baptiste de Perpignan
+  subtitle: |-
+    fête dans le diocèse (solennité à la cathédrale)
+  commons:
+    - dedicace_outside
+    - dedicace_inside
+  color: white
