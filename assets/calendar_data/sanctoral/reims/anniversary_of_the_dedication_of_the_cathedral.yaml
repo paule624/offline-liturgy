@@ -1,0 +1,12 @@
+# Source : Calendrier des fêtes propres au diocèse de Reims
+# (https://nominis.cef.fr/contenus/CALENDRIER_DES_FETES_PROPRES_AU_DIOCESE_DE_REIMS.pdf) :
+# « Dédicace de la cathédrale. Fête, (à la cathédrale : solennité le 18 octobre).
+# Commun de la dédicace. »
+celebration:
+  title: Dédicace de la cathédrale Notre-Dame de Reims
+  subtitle: |-
+    fête dans le diocèse (solennité à la cathédrale le 18 octobre)
+  commons:
+    - dedicace_outside
+    - dedicace_inside
+  color: white

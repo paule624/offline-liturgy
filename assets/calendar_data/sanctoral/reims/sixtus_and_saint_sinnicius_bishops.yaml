@@ -1,0 +1,11 @@
+# Source : Calendrier des fêtes propres au diocèse de Reims
+# (https://nominis.cef.fr/contenus/CALENDRIER_DES_FETES_PROPRES_AU_DIOCESE_DE_REIMS.pdf) :
+# « Sts Sixte et Sinice, premiers évêques de Reims. Fête »
+# Lectures de la messe : 1 Th 2, 1-14 ; Ps 88 (89), 2-3, 4-5, 27-29 ; Mt 10, 26-33
+# (textes non repris ici). Aucune oraison propre trouvée : renvoi au commun.
+celebration:
+  title: Saint Sixte et saint Sinice
+  subtitle: premiers évêques de Reims
+  commons:
+    - pastors_multiple
+  color: white

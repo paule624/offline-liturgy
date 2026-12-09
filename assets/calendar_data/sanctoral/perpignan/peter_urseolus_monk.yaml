@@ -1,0 +1,9 @@
+# Source du titre et du rang : calendrier du diocèse de Perpignan-Elne sur GCatholic
+# (https://gcatholic.org/calendar/2026/FR-perp0-fr) : « Saint Pierre Orseolo, moine »,
+# mémoire facultative. Aucune oraison propre trouvée : renvoi au commun.
+celebration:
+  title: Saint Pierre Orseolo
+  subtitle: moine
+  commons:
+    - saints-male_religious_monk
+  color: white

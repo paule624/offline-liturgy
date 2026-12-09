@@ -1,0 +1,9 @@
+# Source du titre et du rang : calendrier du diocèse de Perpignan-Elne sur GCatholic
+# (https://gcatholic.org/calendar/2026/FR-perp0-fr) : « Sainte Eulalie et Sainte Julie,
+# vierges et martyres », fête. Aucune oraison propre trouvée : renvoi au commun.
+celebration:
+  title: Sainte Eulalie et sainte Julie
+  subtitle: vierges et martyres
+  commons:
+    - martyrs_female_virgin
+  color: red
