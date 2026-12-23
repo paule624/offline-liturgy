@@ -119,16 +119,11 @@ morning:
 middleOfDay:
   psalmody:
   - psalm: PSALM_118_9
-    antiphon:
-    - Je donne ma vie pour mes brebis, car le Père me connaît comme je connais le Père.
   - psalm: PSALM_55
-    antiphon:
-    - Je donne ma vie pour mes brebis, car le Père me connaît comme je connais le Père.
   - psalm: PSALM_56
-    antiphon:
-    - Je donne ma vie pour mes brebis, car le Père me connaît comme je connais le Père.
 
   tierce:
+    antiphon: Je donne ma vie pour mes brebis, car le Père me connaît comme je connais le Père.
     reading:
       biblicalReference: He 4, 14-15
       content: En Jésus, le Fils de Dieu, nous avons le grand prêtre par excellence, celui qui a pénétré au-delà des cieux ; tenons donc ferme l’affirmation de notre foi. En effet, le grand prêtre que nous avons n’est pas incapable, lui, de partager nos faiblesses ; en toutes choses, il a connu l’épreuve comme nous, et il n’a pas péché.
@@ -136,6 +131,7 @@ middleOfDay:
       V/ Maltraité, il s’humilie,
       il n’ouvre pas la bouche.
   sexte:
+    antiphon: Je donne ma vie pour mes brebis, car le Père me connaît comme je connais le Père.
     reading:
       biblicalReference: He 7, 26-27
       content: |-
@@ -144,6 +140,7 @@ middleOfDay:
       V/ Ce sont nos souffrances qu’il a portées,
       nos douleurs qu’il a supportées.
   none:
+    antiphon: Je donne ma vie pour mes brebis, car le Père me connaît comme je connais le Père.
     reading:
       biblicalReference: He 9, 11-12
       content: |-
@@ -204,7 +201,7 @@ vespers:
       immolé, toujours vivant,
       — conduis au terme du passage ceux qui ont franchi la mort.
   oration:
-  - Pour ta gloire, Seigneur, et le salut du genre humain, tu as fait du Christ ton Prêtre éternel et souverain ; accorde au peuple qui t’appartient au prix de son sang et qui célèbre aujourd’hui son mémorial d’obtenir les richesses de vie venues de sa croix et de sa résurrection. Lui qui vit et règne pour les siècles des siècles.
+  - Pour ta gloire, Seigneur, et le salut du genre humain, tu as fait du Christ ton Prêtre éternel et souverain ; accorde au peuple qui t’appartient au prix de son sang et qui célèbre aujourd’hui son mémorial d’obtenir les richesses de vie venues de sa croix et de sa résurrection.
 
 mass:
 - massType: CAENA_DOMINI
@@ -559,7 +556,7 @@ mass:
     Dans ta bienveillance, Seigneur, +
     >fais que la puissance de ce sacrifice
     >purifie tout ce qui vieillit en nous : *
-    qu’elle fasse grandir le vie nouvelle /
+    qu’elle fasse grandir en nous la vie nouvelle /
     >et nous apporte le salut. +
     Par le Christ, notre Seigneur.
   prefaceList:

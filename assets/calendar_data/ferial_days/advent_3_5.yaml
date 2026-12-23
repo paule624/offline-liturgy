@@ -2,9 +2,8 @@ celebration:
   title: Vendredi de la troisième semaine de l’Avent
 invitatory:
   antiphon:
-  - Le Roi qui va venir, venez, adorons-le.
-  - Allons au-devant de celui qui vient.
   - Réjouissez-vous dans le Seigneur, réjouissez-vous, car il est proche.
+  - Allons au-devant de celui qui vient.
 
 oration:
 - Nous t’en supplions, Seigneur, que ta grâce nous devance et nous accompagne toujours, afin que nous puissions obtenir de la venue tant désirée de ton Fils notre soutien en cette vie et pour la vie éternelle.
@@ -118,16 +117,11 @@ morning:
 middleOfDay:
   psalmody:
   - psalm: PSALM_21_1
-    antiphon:
-    - Seigneur, envoie l’Agneau, le souverain de la terre, vers la montagne de Sion.
   - psalm: PSALM_21_2
-    antiphon:
-    - Seigneur, envoie l’Agneau, le souverain de la terre, vers la montagne de Sion.
   - psalm: PSALM_21_3
-    antiphon:
-    - Seigneur, envoie l’Agneau, le souverain de la terre, vers la montagne de Sion.
 
   tierce:
+    antiphon: Seigneur, envoie l’Agneau, le souverain de la terre, vers la montagne de Sion.
     reading:
       biblicalReference: Jr 29, 11.13
       content: |-
@@ -136,6 +130,7 @@ middleOfDay:
       V/ Les nations craindront le nom du Seigneur,
       et tous les rois de la terre, sa gloire.
   sexte:
+    antiphon: Seigneur, envoie l’Agneau, le souverain de la terre, vers la montagne de Sion.
     reading:
       biblicalReference: Jr 30, 18a
       content: |-
@@ -144,6 +139,7 @@ middleOfDay:
       V/ Le Seigneur apparaîtra dans sa gloire :
       le peuple nouveau chantera son Dieu.
   none:
+    antiphon: Seigneur, envoie l’Agneau, le souverain de la terre, vers la montagne de Sion.
     reading:
       biblicalReference: Ba 3, 5-6a
       content: Ne te souviens pas des fautes de nos pères mais, en cette heure, souviens-toi de ta main et de ton Nom. Oui, c’est toi le Seigneur notre Dieu.

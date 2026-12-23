@@ -2,10 +2,8 @@ celebration:
   title: Mardi de la troisième semaine de l’Avent
 invitatory:
   antiphon:
-  - Le Roi qui va venir, venez, adorons-le.
-  - Allons au-devant de celui qui vient.
   - Réjouissez-vous dans le Seigneur, réjouissez-vous, car il est proche.
-
+  - Allons au-devant de celui qui vient.
 oration:
 - Dieu qui as fait de nous une créature nouvelle dans ton Fils, regarde avec bonté l’œuvre de ta miséricorde, et tandis que nous attendons sa venue, préserve-nous de toute déchéance.
 
@@ -75,7 +73,8 @@ readings:
       Il est attentif au devoir des autres, et il néglige son propre devoir. 
       Commence par avoir du zèle pour toi-même, et alors tu auras le droit d’étendre ton zèle jusqu’à ton prochain. 
       Tu sais bien excuser et colorer favorablement ta conduite, et tu ne veux pas admettre les excuses des autres. 
-      Tu agirais avec plus de justice si tu t’accusais toi-même et excusais ton frère. Si tu veux qu’on te supporte, supporte aussi les autres. Il est au milieu de vous, celui que vous ne connaissez pas ; préparez le chemin du Seigneur, écoutez sa voix, amis de l’Époux, pour que votre joie soit parfaite.
+      Tu agirais avec plus de justice si tu t’accusais toi-même et excusais ton frère.
+      Si tu veux qu’on te supporte, supporte aussi les autres.
     responsory: |-
       [rubric](Stance)[/rubric]
       Il est au milieu de vous,
@@ -139,19 +138,12 @@ morning:
 middleOfDay:
   psalmody:
   - psalm: PSALM_118_13
-    antiphon:
-    - |-
-      Rappelle-toi, Seigneur : n’oublie pas sans fin la vie de tes pauvres.
   - psalm: PSALM_73_1
-    antiphon:
-    - |-
-      Rappelle-toi, Seigneur : n’oublie pas sans fin la vie de tes pauvres.
   - psalm: PSALM_73_2
-    antiphon:
-    - |-
-      Rappelle-toi, Seigneur : n’oublie pas sans fin la vie de tes pauvres.
 
   tierce:
+    antiphon: |-
+      Rappelle-toi, Seigneur : n’oublie pas sans fin la vie de tes pauvres.
     reading:
       biblicalReference: Jr 23, 5
       content: Voici venir des jours, déclare le Seigneur, où je donnerai à David un Germe juste ; il régnera en vrai roi, il agira avec intelligence, il exercera dans le pays le droit et la justice.
@@ -159,6 +151,8 @@ middleOfDay:
       V/ Les nations craindront le nom du Seigneur,
       et tous les rois de la terre, sa gloire.
   sexte:
+    antiphon: |-
+      Rappelle-toi, Seigneur : n’oublie pas sans fin la vie de tes pauvres.
     reading:
       biblicalReference: Jr 23, 6
       content: |-
@@ -167,6 +161,8 @@ middleOfDay:
       V/ Le Seigneur apparaîtra dans sa gloire :
       le peuple nouveau chantera son Dieu.
   none:
+    antiphon: |-
+      Rappelle-toi, Seigneur : n’oublie pas sans fin la vie de tes pauvres.
     reading:
       biblicalReference: Cf. Ez 34, 15-16
       content: C’est moi qui ferai paître mon troupeau, et c’est moi qui le ferai reposer, déclare le Seigneur DIEU ! La brebis perdue, je la chercherai. Celle qui est blessée, je la soignerai. Celle qui est faible, je lui rendrai des forces. Je la ferai paître avec justice.

@@ -1,4 +1,8 @@
 [
+  "amiens",
+  "angers",
+  "arras",
+  "auch",
   "basel",
   "belgium",
   "bordeaux",
@@ -12,6 +16,7 @@
   "lille",
   "luxembourg",
   "lyon",
+  "mende",
   "monaco",
   "nanterre",
   "north-africa",
@@ -26,5 +31,6 @@
   "toulouse",
   "troyes",
   "valence",
+  "vannes",
   "versailles"
 ]

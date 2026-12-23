@@ -1,6 +1,6 @@
 name: offline_liturgy
 description: A liturgy package.
-version: 3.1.0
+version: 3.3.0
 # repository: https://github.com/my_org/my_repo
 
 environment:
@@ -38,6 +38,18 @@ flutter:
     - assets/calendar_data/sanctoral/saint_denis/
     - assets/calendar_data/sanctoral/versailles/
     - assets/calendar_data/sanctoral/toulouse/
+    - assets/calendar_data/sanctoral/vannes/
+    - assets/calendar_data/sanctoral/auch/
+    - assets/calendar_data/sanctoral/amiens/
+    - assets/calendar_data/sanctoral/angers/
+    - assets/calendar_data/sanctoral/mende/
+    - assets/calendar_data/sanctoral/arras/
+    - assets/calendar_data/sanctoral/angouleme/
+    - assets/calendar_data/sanctoral/coutances/
+    - assets/calendar_data/sanctoral/gap/
+    - assets/calendar_data/sanctoral/laval/
+    - assets/calendar_data/sanctoral/nimes/
+    - assets/calendar_data/sanctoral/strasbourg/
     - assets/calendar_data/sanctoral/perpignan/
     - assets/calendar_data/sanctoral/reims/
     - assets/calendar_data/complines/

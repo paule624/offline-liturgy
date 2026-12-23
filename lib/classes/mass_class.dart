@@ -135,13 +135,21 @@ class MassGospel extends MassReadingContent {
       );
 }
 
+/// How a proper second reading is used outside a solemnity.
+enum OutsideSolemnity { omit, firstReadingChoice }
+
 /// One section of the Liturgy of the Word.
 /// The partType determines the concrete subtype of each [MassReadingContent].
 class MassReadingPart {
   final String partType;
   final List<MassReadingContent> partContents;
+  final OutsideSolemnity? outsideSolemnity;
 
-  MassReadingPart({required this.partType, required this.partContents});
+  MassReadingPart({
+    required this.partType,
+    required this.partContents,
+    this.outsideSolemnity,
+  });
 
   factory MassReadingPart.fromJson(Map<String, dynamic> json) {
     final partType = json['partType']?.toString() ?? '';
@@ -160,8 +168,47 @@ class MassReadingPart {
         contents = rawContents.map((e) => MassReading.fromJson(e)).toList();
     }
 
-    return MassReadingPart(partType: partType, partContents: contents);
+    final outsideSolemnity = partType == 'READING_2'
+        ? OutsideSolemnity.values.asNameMap()[json['outsideSolemnity']]
+        : null;
+    return MassReadingPart(
+      partType: partType,
+      partContents: contents,
+      outsideSolemnity: outsideSolemnity,
+    );
   }
+}
+
+/// Filter a proper lectionary at the celebration's effective rank. A proper
+/// may reserve all its readings for a solemnity, or restrict only a second
+/// reading. Unknown rank is treated as ferial.
+List<MassReadingPart> properPartsAtRank(
+  List<MassReadingPart> parts,
+  int? precedence, {
+  bool readingsOnlyAtSolemnity = false,
+}) {
+  if ((precedence ?? 13) <= 4) return parts;
+  if (readingsOnlyAtSolemnity) return [];
+  if (!parts.any((p) => p.outsideSolemnity != null)) return parts;
+  final choices = [
+    for (final part in parts)
+      if (part.outsideSolemnity == OutsideSolemnity.firstReadingChoice)
+        ...part.partContents,
+  ];
+  final first = parts.indexWhere((p) => p.partType == 'READING_1');
+  return [
+    if (first < 0 && choices.isNotEmpty)
+      MassReadingPart(partType: 'READING_1', partContents: choices),
+    for (final (index, part) in parts.indexed)
+      if (part.outsideSolemnity == null)
+        if (index == first && choices.isNotEmpty)
+          MassReadingPart(
+            partType: part.partType,
+            partContents: [...part.partContents, ...choices],
+          )
+        else
+          part,
+  ];
 }
 
 /// One single-key entry (description/PE1/PE2/PE3) of an
@@ -255,6 +302,9 @@ class Mass {
   String? note;
   List<MassAntiphon>? entranceAntiphon;
   List<String>? collect;
+
+  /// True when the whole proper lectionary is reserved for a solemnity.
+  final bool readingsOnlyAtSolemnity;
   List<MassReadingPart>? readingParts;
   List<String>? offeringPrayer;
   // Alternative prefaces for this Mass, referenced by code and resolved like
@@ -279,6 +329,7 @@ class Mass {
     this.note,
     this.entranceAntiphon,
     this.collect,
+    this.readingsOnlyAtSolemnity = false,
     this.readingParts,
     this.offeringPrayer,
     this.prefaceList,
@@ -300,6 +351,7 @@ class Mass {
           .map((e) => MassAntiphon.fromJson(e))
           .toList(),
       collect: asYamlList(json['collect'])?.map((e) => e.toString()).toList(),
+      readingsOnlyAtSolemnity: json['readingsOnlyAtSolemnity'] == true,
       readingParts: asYamlList(json['readingParts'])
           ?.whereType<Map<String, dynamic>>()
           .map((e) => MassReadingPart.fromJson(e))

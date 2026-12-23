@@ -29,7 +29,7 @@ readings:
     subtitle: Promesses de paix et de bonheur
     ref: Is 65, 13-25
     content: |-
-      Ainsi parle le Seigneur DIEU : Voici : mes serviteurs mangeront ; vous, vous aurez faim, mes serviteurs boiront ; vous, vous aurez soif. Voici : mes serviteurs seront pleins d’allégresse ; vous, vous serez pleins de honte. mes serviteurs crieront de joie, le cœur en fête ; vous, vous pousserez des cris dans la douleur de votre cœur, vous hurlerez, l’esprit brisé ! Pour mes élus, votre nom servira de malédiction : « Qu’il te fasse mourir comme un tel, le Seigneur DIEU ! » — Mais à ses serviteurs Dieu donnera un autre nom. Quiconque voudra se bénir lui-même dans le pays se bénira par le Dieu fidèle, et quiconque, dans le pays, fera un serment le fera par le Dieu fidèle. Car la détresse passée sera oubliée, elle aura disparu à mes yeux. 
+      Ainsi parle le Seigneur DIEU : Voici : mes serviteurs mangeront ; vous, vous aurez faim, mes serviteurs boiront ; vous, vous aurez soif. Voici : mes serviteurs seront pleins d’allégresse ; vous, vous serez pleins de honte. Mes serviteurs crieront de joie, le cœur en fête ; vous, vous pousserez des cris dans la douleur de votre cœur, vous hurlerez, l’esprit brisé ! Pour mes élus, votre nom servira de malédiction : « Qu’il te fasse mourir comme un tel, le Seigneur DIEU ! » — Mais à ses serviteurs Dieu donnera un autre nom. Quiconque voudra se bénir lui-même dans le pays se bénira par le Dieu fidèle, et quiconque, dans le pays, fera un serment le fera par le Dieu fidèle. Car la détresse passée sera oubliée, elle aura disparu à mes yeux. 
       Oui, voici : je vais créer un ciel nouveau et une terre nouvelle, on ne se souviendra plus du passé, il ne reviendra plus à l’esprit. Soyez plutôt dans la joie, exultez sans fin pour ce que je crée. Car je vais recréer Jérusalem, pour qu’elle soit exultation, et que son peuple devienne joie. J’exulterai en Jérusalem, je trouverai ma joie dans mon peuple. On n’y entendra plus de pleurs ni de cris. Là, plus de nourrisson emporté en quelques jours, ni d’homme qui ne parvienne au bout de sa vieillesse ; le plus jeune mourra centenaire, ne pas atteindre cent ans sera malédiction. On bâtira des maisons, on y habitera ; on plantera des vignes, on mangera leurs fruits. On ne bâtira pas pour qu’un autre habite, on ne plantera pas pour qu’un autre mange ; car les jours de mon peuple seront comme les jours d’un arbre, et mes élus jouiront des ouvrages de leurs mains. Ils ne se fatigueront pas pour rien, ils n’enfanteront plus pour l’épouvante, car ils sont la descendance des bénis du SEIGNEUR, eux et leur postérité. Alors, avant qu’ils n’appellent, moi, je répondrai ; ils parleront encore que moi, je les aurai entendus. Le loup et l’agneau auront même pâture, le lion, comme le bœuf, mangera du fourrage ; le serpent, lui, se nourrira de poussière. Il n’y aura plus de mal ni de corruption sur toute ma montagne sainte, — dit le SEIGNEUR.
     responsory: |-
       R/ Voici la demeure de Dieu avec les hommes !
@@ -122,20 +122,15 @@ morning:
       Tu as confié à ton Église ta parole et ton corps :
       — qu’ils soient notre pain tous les jours.
   oration:
-  - Dieu éternel et tout-puissant, tu as voulu que, dans ton Fils unique, nous devenions pour toi de nouvelles créatures ; que ta grâce nous modèle à l’image du Christ en qui notre nature est unie à la tienne. Lui qui vit et règne pour les siècles des siècles.
+  - Dieu éternel et tout-puissant, tu as voulu que, dans ton Fils unique, nous devenions pour toi de nouvelles créatures ; que ta grâce nous modèle à l’image du Christ en qui notre nature est unie à la tienne.
 
 middleOfDay:
   psalmody:
   - psalm: PSALM_118_10
-    antiphon:
-    - Le Dieu de mon amour vient à moi.
   - psalm: PSALM_58
-    antiphon:
-    - Le Dieu de mon amour vient à moi.
   - psalm: PSALM_59
-    antiphon:
-    - Le Dieu de mon amour vient à moi.
   tierce:
+    antiphon: Le Dieu de mon amour vient à moi.
     reading:
       biblicalReference: Cf. Jr 31, 7-8
       content: |-
@@ -144,6 +139,7 @@ middleOfDay:
       V/ Il est apparu sur la terre,
       il a vécu parmi les hommes.
   sexte:
+    antiphon: Le Dieu de mon amour vient à moi.
     reading:
       biblicalReference: Jr 31, 11-12
       content: Le Seigneur a racheté Jacob, il l’a délivré de la main d’un plus fort. Ils viendront, hurlant de joie au mont Sion, ils afflueront vers les biens du Seigneur.
@@ -151,6 +147,7 @@ middleOfDay:
       V/ Les nations verront ta justice,
       tous les rois verront ta gloire.
   none:
+    antiphon: Le Dieu de mon amour vient à moi.
     reading:
       biblicalReference: Za 8,7-8
       content: Voici que je sauve mon peuple, en le ramenant du pays de l’orient et du pays de l’occident. Je les ferai venir pour qu’ils demeurent au milieu de Jérusalem. Ils seront mon peuple et je serai leur Dieu, dans la fidélité et dans la justice.

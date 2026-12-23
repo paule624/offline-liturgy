@@ -18,7 +18,7 @@ const liturgicalTimeLabels = {
   'lent': 'Carême',
   'christmas': 'Temps de Noël',
   'holyweek': 'Semaine Sainte',
-  'paschaloctave': 'Octave Pascal',
+  'paschaloctave': 'Octave pascale',
   'christmasoctave': 'Octave de Noël',
 };
 
@@ -29,7 +29,7 @@ const liturgicalTimeLabelsDative = {
   'lent': 'du Carême',
   'christmas': 'du Temps de Noël',
   'holyweek': 'de la Semaine Sainte',
-  'paschaloctave': 'de l’Octave Pascal',
+  'paschaloctave': 'de l’Octave pascale',
   'christmasoctave': 'de l’Octave de Noël',
 };
 
@@ -52,7 +52,7 @@ const Map<String, String> liturgyLabels = {
   'introduction': 'Introduction',
   'simeon_canticle': 'Cantique de Syméon',
   'oration': 'Oraison',
-  'marial_hymns': 'Hymnes Mariales',
+  'marial_hymns': 'Hymnes mariales',
   'hymns': 'Hymne',
   'te-deum': 'Te Deum',
   'blessing': 'Bénédiction',
@@ -94,11 +94,11 @@ const Map<String, String> liturgyLabels = {
   'retry': 'recommencer',
   'or': '[rubric]ou bien :[/rubric]',
   "officeIntroduction":
-      "R/ Dieu, viens à mon aide.\nV/ Seigneur, à notre secours.\n\nGloire au Père, et au Fils, et au Saint-Esprit,\nau Dieu qui était et qui vient,\npour les siècles des siècles.\nAmen. Alléluia.",
+      "V/ Dieu, viens à mon aide.\nR/ Seigneur, à notre secours.\n\nGloire au Père, et au Fils, et au Saint-Esprit,\nau Dieu qui est, qui était et qui vient,\npour les siècles des siècles.\nAmen. Alléluia.",
   "officeIntroductionLent":
-      "R/ Dieu, viens à mon aide.\nV/ Seigneur, à notre secours.\n\nGloire au Père, et au Fils, et au Saint-Esprit,\nau Dieu qui était et qui vient,\npour les siècles des siècles.\nAmen.",
+      "V/ Dieu, viens à mon aide.\nR/ Seigneur, à notre secours.\n\nGloire au Père, et au Fils, et au Saint-Esprit,\nau Dieu qui est, qui était et qui vient,\npour les siècles des siècles.\nAmen.",
   "invitatoryIntroduction":
-      "R/ Seigneur, ouvre mes lèvres.\nV/ Et ma bouche publiera ta louange.",
+      "V/ Seigneur, ouvre mes lèvres.\nR/ Et ma bouche publiera ta louange.",
   "officeBenediction":
       "[rubric]Si l’office est présidé par un prêtre ou un diacre :[/rubric]\nV/ Le Seigneur soit avec vous.\nR/ Et avec votre esprit.\n\nQue Dieu tout-puissant vous bénisse,\nle Père, et le Fils, et le Saint-Esprit. Amen.\n\nV/ Bénissons le Seigneur.\nR/ Nous rendons grâce à Dieu.\n\n[rubric]Si l’office n’est pas présidé par un prêtre ou un diacre, et dans la récitation privée :[/rubric]\nQue le Seigneur nous bénisse,\nqu’il nous garde de tout mal\net nous conduise à la vie éternelle.\nAmen.\n\n[rubric]ou bien :[/rubric]\nQue le Dieu de l’espérance vous remplisse\nde toute joie et de toute paix\ndans la foi. Amen",
   "shortBlessing": "V/ Bénissons le Seigneur.\nR/ Nous rendons grâce à Dieu.",
@@ -159,7 +159,7 @@ const Map<String, String> readingsTypeLabels = {
   'READING_5': 'Cinquième lecture',
   'READING_6': 'Sixième lecture',
   'READING_7': 'Septième lecture',
-  'EPISTLE': "Épitre",
+  'EPISTLE': "Épître",
   'PSALM': 'Psaume',
   'CANTICLE': 'Cantique',
   'ALLELUIA': 'Acclamation de l’Évangile',
@@ -170,14 +170,14 @@ const Map<String, String> readingsTypeLabels = {
 const Map<String, String> massTypeLabels = {
   'EVENING_MASS': 'Messe de la veille au soir',
   'NIGHT_MASS': 'Messe de la nuit',
-  'DAWN_MASS': 'Messe de l’Aurore',
+  'DAWN_MASS': 'Messe de l’aurore',
   'DAY_MASS': 'Messe du jour',
-  'VIGIL_MASS': 'Messe de Vigile',
+  'VIGIL_MASS': 'Messe de vigile',
   'EASTER_VIGIL': 'Vigile de Pâques',
   'FIRST_MASS': 'Première messe',
   'SECOND_MASS': 'Deuxième messe',
   'THIRD_MASS': 'Troisième messe',
-  'CHRISM_MASS': 'Messe Chrismale',
+  'CHRISM_MASS': 'Messe chrismale',
   'CAENA_DOMINI': 'Messe en mémoire de la Cène du Seigneur',
   'CELEBRATION_OF_THE_PASSION': 'Célébration de la Passion',
   'PROCESSION_WITH_PALMS': 'Procession des Rameaux',

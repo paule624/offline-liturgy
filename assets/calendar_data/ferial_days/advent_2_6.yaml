@@ -2,7 +2,8 @@ celebration:
   title: Samedi de la deuxième semaine de l’Avent
 invitatory:
   antiphon:
-  - Le Roi qui va venir, venez, adorons-le.
+  - |-
+    Réjouis-toi, Sion, car je viens : j’habiterai au milieu de toi.
   - Allons au-devant de celui qui vient.
   - Réjouissez-vous dans le Seigneur, réjouissez-vous, car il est proche.
 
@@ -112,16 +113,11 @@ morning:
 middleOfDay:
   psalmody:
   - psalm: PSALM_118_11
-    antiphon:
-    - Usé par l’attente du salut, j’espère encore ta parole.
   - psalm: PSALM_60
-    antiphon:
-    - Usé par l’attente du salut, j’espère encore ta parole.
   - psalm: PSALM_63
-    antiphon:
-    - Usé par l’attente du salut, j’espère encore ta parole.
 
   tierce:
+    antiphon: Usé par l’attente du salut, j’espère encore ta parole.
     reading:
       biblicalReference: Is 4, 2
       content: En ce jour-là, le Germe que fera pousser le Seigneur sera l’honneur et la gloire des rescapés d’Israël, le Fruit de la terra sera leur fierté et leur couronne.
@@ -129,6 +125,7 @@ middleOfDay:
       V/ Les nations craindront le nom du Seigneur,
       et tous les rois de la terre, sa gloire.
   sexte:
+    antiphon: Usé par l’attente du salut, j’espère encore ta parole.
     reading:
       biblicalReference: Is 4, 3
       content: |-
@@ -137,6 +134,7 @@ middleOfDay:
       V/ Le Seigneur apparaîtra dans sa gloire :
       le peuple nouveau chantera son Dieu.
   none:
+    antiphon: Usé par l’attente du salut, j’espère encore ta parole.
     reading:
       biblicalReference: Is 61, 11
       content: De même que la terre fait éclore ses germes, et qu’un jardin fait éclore ses semences, ainsi le Seigneur fera germer la justice et la louange devant toutes les nations.
