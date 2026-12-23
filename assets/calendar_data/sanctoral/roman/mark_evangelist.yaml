@@ -7,7 +7,7 @@ celebration:
   color: red
 
 oration:
-- Dieu qui as confié à l’évangéliste saint Marc la mission de proclamer la Bonne Nouvelle, accorde-nous de si bien profiter de son enseignement que nous marchions sur les traces du Christ. Lui qui vit et règne pour les siècles des siècles.
+- Dieu qui as confié à l’évangéliste saint Marc la mission de proclamer la Bonne Nouvelle, accorde-nous de si bien profiter de son enseignement que nous marchions sur les traces du Christ. {conclusion:son-mentioned}
 
 readings:
   verse: |-
@@ -213,21 +213,21 @@ mass:
       content: |-
         En ce temps-là,
         Jésus ressuscité se manifesta aux onze Apôtres et leur dit :
-        « Allez dans le monde entier.
-        Proclamez l’Évangile à toute la création.
-        Celui qui croira et sera baptisé
-        sera sauvé ;
-        celui qui refusera de croire
-        sera condamné.
-        Voici les signes qui accompagneront
-        ceux qui deviendront croyants :
-        en mon nom, ils expulseront les démons ;
-        ils parleront en langues nouvelles ;
-        ils prendront des serpents dans leurs mains
-        et, s’ils boivent un poison mortel,
-        il ne leur fera pas de mal ;
-        ils imposeront les mains aux malades,
-        et les malades s’en trouveront bien. »
+        >« Allez dans le monde entier.
+        >Proclamez l’Évangile à toute la création.
+        >Celui qui croira et sera baptisé
+        >sera sauvé ;
+        >celui qui refusera de croire
+        >sera condamné.
+        >Voici les signes qui accompagneront
+        >ceux qui deviendront croyants :
+        >en mon nom, ils expulseront les démons ;
+        >ils parleront en langues nouvelles ;
+        >ils prendront des serpents dans leurs mains
+        >et, s’ils boivent un poison mortel,
+        >il ne leur fera pas de mal ;
+        >ils imposeront les mains aux malades,
+        >et les malades s’en trouveront bien. »
         Le Seigneur Jésus,
         après leur avoir parlé,
         fut enlevé au ciel

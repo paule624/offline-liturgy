@@ -6,7 +6,7 @@ celebration:
     - virgin-mary
 
 oration:
-  - Seigneur Dieu, tu as voulu que la Mère de ton Fils soit aussi notre Mère ; accorde-nous de persévérer dans la pénitence et la prière pour le salut du monde ; puissions-nous devenir ainsi, de jour en jour, des artisans efficaces du royaume du Christ.
+  - Seigneur Dieu, tu as voulu que la Mère de ton Fils soit aussi notre Mère ; accorde-nous de persévérer dans la pénitence et la prière pour le salut du monde ; puissions-nous devenir ainsi, de jour en jour, des artisans efficaces du royaume du Christ. {conclusion:son-mentioned}
 
 mass:
 - massType: DAY_MASS
@@ -79,11 +79,11 @@ mass:
         comme Jésus était en train de parler,
         une femme éleva la voix au milieu de la foule
         pour lui dire :
-        « Heureuse la mère qui t’a porté en elle,
-        et dont les seins t’ont nourri ! »
+        >« Heureuse la mère qui t’a porté en elle,
+        >et dont les seins t’ont nourri ! »
         Alors Jésus lui déclara :
-        « Heureux plutôt ceux qui écoutent la parole de Dieu,
-        et qui la gardent ! »
+        >« Heureux plutôt ceux qui écoutent la parole de Dieu,
+        >et qui la gardent ! »
         
   offeringPrayer: null
   prefaceList: 

@@ -8,7 +8,7 @@ celebration:
 
 oration:
   - |-
-    Tu as voulu, Seigneur, que les travaux apostoliques de l’évêque saint Turibio et son amour de la vérité fassent grandir ton Église : accorde au peuple qui t’est consacré une foi et une sainteté toujours en progrès.
+    Tu as voulu, Seigneur, que les travaux apostoliques de l’évêque saint Turibio et son amour de la vérité fassent grandir ton Église : accorde au peuple qui t’est consacré une foi et une sainteté toujours en progrès. {conclusion:christ}
 
 readings:
   patristicReading:
@@ -110,10 +110,10 @@ mass:
         parce qu’elles étaient désemparées et abattues
         comme des brebis sans berger.
         Il dit alors à ses disciples :
-        « La moisson est abondante,
-        mais les ouvriers sont peu nombreux.
-        Priez donc le maître de la moisson
-        d’envoyer des ouvriers pour sa moisson. »
+        >« La moisson est abondante,
+        >mais les ouvriers sont peu nombreux.
+        >Priez donc le maître de la moisson
+        >d’envoyer des ouvriers pour sa moisson. »
         
   offeringPrayer: null
   communionAntiphon: null

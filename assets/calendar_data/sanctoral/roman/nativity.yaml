@@ -4,7 +4,7 @@ celebration:
 
 oration:
 - |-
-  Dieu tout-puissant, en ton Verbe fait chair une lumière nouvelle nous envahit : puisqu’elle éclaire déjà nos cœurs par la foi, fais qu’elle resplendisse dans notre vie.
+  Dieu tout-puissant, en ton Verbe fait chair une lumière nouvelle nous envahit : puisqu’elle éclaire déjà nos cœurs par la foi, fais qu’elle resplendisse dans notre vie. {conclusion:christ}
 
 firstVespers:
   hymn:
@@ -54,8 +54,8 @@ firstVespers:
       — associe les défunts à ta gloire.
   oration:
   - |-
-    Chaque année, Seigneur, tu ravives en nous la joyeuse espérance du salut ; nous accueillons dans l’allégresse ton Fils unique qui vient nous racheter, accorde-nous de le regarder sans crainte quand il viendra nous juger.
-    [rubric]On omet Complies si l’on participe à l’office de la nuit.[/rubric]
+    Chaque année, Seigneur, tu ravives en nous la joyeuse espérance du salut ; nous accueillons dans l’allégresse ton Fils unique qui vient nous racheter, accorde-nous de le regarder sans crainte quand il viendra nous juger. {conclusion:son-mentioned}
+  note: '[rubric]On omet Complies si l’on participe à l’office de la nuit.[/rubric]'
 
 invitatory:
   antiphon:
@@ -285,7 +285,7 @@ vespers:
       Verbe de Dieu, par ton incarnation, tu as recréé notre nature atteinte par la mort :
       — fais entrer nos frères défunts dans la création nouvelle.
   oration:
-  - Père, toi qui as merveilleusement créé l’homme et, plus merveilleusement encore, rétabli sa dignité, fais-nous participer à la divinité de ton Fils, puisqu’il a voulu prendre notre humanité.
+  - Père, toi qui as merveilleusement créé l’homme et, plus merveilleusement encore, rétabli sa dignité, fais-nous participer à la divinité de ton Fils, puisqu’il a voulu prendre notre humanité. {conclusion:son-mentioned}
 mass:
 - massType: EVENING_MASS
 
@@ -548,7 +548,7 @@ mass:
     >accorde-nous de reprendre vie
     >en rappelant la naissance de ton Fils unique, /
     puisque notre faim et notre soif
-    >sont apaisés par le sacrement du ciel.
+    >sont apaisées par le sacrement du ciel.
     Par le Christ, notre Seigneur.
   solemnBlessingList: null
 - massType: NIGHT_MASS
@@ -768,9 +768,9 @@ mass:
         et devant lui, son ouvrage.
 
         Eux seront appelés « Peuple-saint »,
-        « Rachetés-par-le-Seigneur »,
+        >« Rachetés-par-le-Seigneur »,
         et toi, on t’appellera « La-Désirée »,
-        « La-Ville-qui-n’est-plus-délaissée ».
+        >« La-Ville-qui-n’est-plus-délaissée ».
   - partType: PSALM
     partContents:
     - biblicalRef: Ps 96 (97), 1.6, 11-12

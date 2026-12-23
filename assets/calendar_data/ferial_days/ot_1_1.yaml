@@ -114,7 +114,7 @@ readings:
       et à ceux qui l’aiment il a donné la sagesse.
   oration:
   - |-
-    Aux appels de ton peuple en prière, réponds, Seigneur, en ta bonté : donne à chacun la claire vision de ce qu’il doit faire et la force de l’accomplir.
+    Aux appels de ton peuple en prière, réponds, Seigneur, en ta bonté : donne à chacun la claire vision de ce qu’il doit faire et la force de l’accomplir. {conclusion:christ}
 
 morning:
   hymn:
@@ -163,7 +163,7 @@ morning:
       Ta volonté, Seigneur, est lumière sur le chemin ; 
       — que les jeunes découvrent la joie de te servir.
   oration:
-  - Que ta grâce inspire notre action, Seigneur, et la soutienne jusqu’au bout, pour que toutes nos activités prennent leur source en toi et reçoivent de toi leur achèvement. Par Jésus Christ, ton Fils, notre Seigneur et notre Dieu, qui règne avec toi et le Saint-Esprit, maintenant et pour les siècles des siècles. Amen.
+  - Que ta grâce inspire notre action, Seigneur, et la soutienne jusqu’au bout, pour que toutes nos activités prennent leur source en toi et reçoivent de toi leur achèvement. {conclusion:christ}
 
 middleOfDay:
   psalmody:
@@ -184,7 +184,7 @@ middleOfDay:
     responsory: |-
       V/ Je bénirai le Seigneur en tout temps,
       sa louange sans cesse en ma bouche.
-    oration: Père très bon, toi qui as confié la terre aux hommes pour qu’ils la gardent et la travaillent, pour qu’ils puissent progresser en s’entraidant, donne-nous de mener nos travaux avec un esprit filial envers toi et un esprit fraternel envers tous. Par Jésus, le Christ, notre Seigneur. Amen.
+    oration: Père très bon, toi qui as confié la terre aux hommes pour qu’ils la gardent et la travaillent, pour qu’ils puissent progresser en s’entraidant, donne-nous de mener nos travaux avec un esprit filial envers toi et un esprit fraternel envers tous. {conclusion:christ}
   sexte:
     reading:
       biblicalReference: Jc 1, 19-20.26
@@ -192,7 +192,7 @@ middleOfDay:
     responsory: |-
       V/ Ne m’abandonne pas, Dieu mon salut,
       tu restes mon secours.
-    oration: Maître de la vigne et de la moisson, toi qui répartis les tâches et donnes le vrai salaire, aide-nous à porter le poids du jour sans murmurer contre ta volonté. Par Jésus, le Christ, notre Seigneur. Amen
+    oration: Maître de la vigne et de la moisson, toi qui répartis les tâches et donnes le vrai salaire, aide-nous à porter le poids du jour sans murmurer contre ta volonté. {conclusion:christ}
   none:
     reading:
       biblicalReference: 1P 1, 17b-19
@@ -201,7 +201,7 @@ middleOfDay:
     responsory: |-
       V/ Libère-moi, Seigneur, prends pitié de moi,
       dans l’assemblée, je te bénirai.
-    oration: Tu nous invites, Seigneur, à nous réunir près de toi comme les Apôtres qui montaient au Temple à la neuvième heure. Que notre prière faite au nom de Jésus appelle ton salut sur tous ceux qui invoquent son nom. Lui qui vit et règne pour les siècles des siècles.pour les siècles des siècles. Amen.
+    oration: Tu nous invites, Seigneur, à nous réunir près de toi comme les Apôtres qui montaient au Temple à la neuvième heure. Que notre prière faite au nom de Jésus appelle ton salut sur tous ceux qui invoquent son nom. {conclusion:son-mentioned}
 vespers:
   hymn:
   - o-dieu-qui-fis-jaillir-de-l-ombre
@@ -250,7 +250,7 @@ vespers:
       — accueille-les dans ton repos éternel.
   oration:
   - |-
-    Que nos voix te magnifient, Seigneur : par amour pour nous, tu t’es penché sur Marie, ton humble servante ; fais-nous connaître toutes les joies de ton salut. Par Jésus Christ, ton Fils, notre Seigneur, qui vit et règne avec toi dans l’unité du Saint-Esprit, Dieu, pour les siècles des siècles. Amen.
+    Que nos voix te magnifient, Seigneur : par amour pour nous, tu t’es penché sur Marie, ton humble servante ; fais-nous connaître toutes les joies de ton salut. {conclusion:christ}
 mass:
 - massType: DAY_MASS
   readingParts:
@@ -298,36 +298,36 @@ mass:
         « Sa rivale cherchait à la mettre en colère parce que le Seigneur avait rendu Anne stérile »
       content: |-
         Il y avait un homme de la ville de Rama,
-        dans la montagne d’Éphraïm ;
-        il s’appelait Elcana,
-        c’était un Éphratéen.
-         Cet homme avait deux femmes.
+        >dans la montagne d’Éphraïm ;
+        >il s’appelait Elcana,
+        >c’était un Éphratéen.
+        Cet homme avait deux femmes.
         L’une s’appelait Anne, l’autre Peninna.
         Peninna avait des enfants,
-        mais Anne n’en avait pas.
-         Chaque année, Elcana montait de sa ville au sanctuaire de Silo
-        pour se prosterner devant le Seigneur de l’univers
-        et lui offrir un sacrifice.
+        >mais Anne n’en avait pas.
+        Chaque année, Elcana montait de sa ville au sanctuaire de Silo
+        >pour se prosterner devant le Seigneur de l’univers
+        >et lui offrir un sacrifice.
         C’est à Silo que résidaient, comme prêtres du Seigneur,
-        les deux fils d’Éli, Hofni et Pinhas.
-         Un jour, Elcana offrait le sacrifice ;
-        il distribua des parts de la victime à sa femme Peninna,
-        à tous ses fils et à toutes ses filles.
-         Mais à Anne, il donna une part de choix
-        car il aimait Anne,
-        que pourtant le Seigneur avait rendue stérile.
-         Sa rivale cherchait, par des paroles blessantes,
-        à la mettre en colère
-        parce que le Seigneur l’avait rendue stérile.
-         Cela recommençait tous les ans,
-        quand Anne montait au sanctuaire du Seigneur :
-        Peninna cherchait à la mettre en colère.
+        >les deux fils d’Éli, Hofni et Pinhas.
+        Un jour, Elcana offrait le sacrifice ;
+        >il distribua des parts de la victime à sa femme Peninna,
+        >à tous ses fils et à toutes ses filles.
+        Mais à Anne, il donna une part de choix
+        >car il aimait Anne,
+        >que pourtant le Seigneur avait rendue stérile.
+        Sa rivale cherchait, par des paroles blessantes,
+        >à la mettre en colère
+        >parce que le Seigneur l’avait rendue stérile.
+        Cela recommençait tous les ans,
+        >quand Anne montait au sanctuaire du Seigneur :
+        >Peninna cherchait à la mettre en colère.
         Anne pleura et ne voulut rien manger.
-         Son mari Elcana lui dit :
-        « Anne, pourquoi pleures-tu ? Pourquoi ne manges-tu pas ?
-        Pourquoi ton cœur est-il triste ?
-        Et moi, est-ce que je ne compte pas à tes yeux
-        plus que dix fils ? »
+        Son mari Elcana lui dit :
+        >« Anne, pourquoi pleures-tu ? Pourquoi ne manges-tu pas ?
+        >Pourquoi ton cœur est-il triste ?
+        >Et moi, est-ce que je ne compte pas à tes yeux
+        >plus que dix fils ? »
   - partType: PSALM
     partContents:
     - biblicalRef: Ps 96 (97), 1-2, 6-7, 8bc-9
@@ -391,18 +391,18 @@ mass:
         Jésus partit pour la Galilée
         proclamer l’Évangile de Dieu ;
         il disait :
-        « Les temps sont accomplis :
-        le règne de Dieu est tout proche.
-        Convertissez-vous
-        et croyez à l’Évangile. »
+        >« Les temps sont accomplis :
+        >le règne de Dieu est tout proche.
+        >Convertissez-vous
+        >et croyez à l’Évangile. »
 
         Passant le long de la mer de Galilée,
         Jésus vit Simon et André, le frère de Simon,
         en train de jeter les filets dans la mer,
         car c’étaient des pêcheurs.
         Il leur dit :
-        « Venez à ma suite.
-        Je vous ferai devenir pêcheurs d’hommes. »
+        >« Venez à ma suite.
+        >Je vous ferai devenir pêcheurs d’hommes. »
         Aussitôt, laissant leurs filets,
         ils le suivirent.
 

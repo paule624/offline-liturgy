@@ -2,14 +2,14 @@ celebration:
   title: Saint Germier
   subtitle: évêque
   description: |-
-    Originaire d’Angoulême, Germier fit ses études à Toulouse. Il y fut sacré évêque de Toulouse. A sa mort, il fut enseveli dans l’Abbaye de Lézat. De là, ses restes furent transférés dans l’église paroissiale de Muret. Quelques parcelles sont conservées dans l’église Notre-Dame de la Dalbade, à Toulouse.
+    Originaire d’Angoulême, Germier fit ses études à Toulouse. Il y fut sacré évêque de Toulouse. À sa mort, il fut enseveli dans l’Abbaye de Lézat. De là, ses restes furent transférés dans l’église paroissiale de Muret. Quelques parcelles sont conservées dans l’église Notre-Dame de la Dalbade, à Toulouse.
   commons:
     - pastors_bishop
   color: white
 
 oration:
   - |-
-    Dieu éternel et tout puissant, tu as établi dans ton Église l’évêque saint Germier pour nourrir ton peuple de sa parole et le former par ses exemples ; Par son intercession, dirige sur le chemin du salut les pasteurs de ton Église et le troupeau qui leur est confié. Que ta grâce nous enseigne ce que tu attends de nous et nous donne la force d’y conformer notre vie.
+    Dieu éternel et tout puissant, tu as établi dans ton Église l’évêque saint Germier pour nourrir ton peuple de sa parole et le former par ses exemples ; Par son intercession, dirige sur le chemin du salut les pasteurs de ton Église et le troupeau qui leur est confié. Que ta grâce nous enseigne ce que tu attends de nous et nous donne la force d’y conformer notre vie. {conclusion:christ}
 readings:
   patristicReading:
     - title: HOMÉLIE DE SAINT JEAN CHRYSOSTOME SUR SAINT MATTHIEU (15)

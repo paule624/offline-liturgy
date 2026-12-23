@@ -74,7 +74,7 @@ readings:
       conquiers la vie éternelle
       à laquelle tu as été appelé.
   oration:
-  - Dieu créateur et maître de toutes choses, regarde-nous, et pour que nous ressentions l’effet de ton amour, accorde-nous de te servir avec un cœur sans partage.
+  - Dieu créateur et maître de toutes choses, regarde-nous, et pour que nous ressentions l’effet de ton amour, accorde-nous de te servir avec un cœur sans partage. {conclusion:christ}
 
 morning:
   hymn:
@@ -128,7 +128,7 @@ morning:
       Au jour du jugement,
   oration:
   - |-
-    Dieu éternel et tout-puissant, tu es la lumière de toutes les lumières, et le jour qui ne finit pas ; dès le matin de ce jour nouveau nous te prions : que la clarté de ta présence, en chassant la nuit du péché, illumine nos cœurs.
+    Dieu éternel et tout-puissant, tu es la lumière de toutes les lumières, et le jour qui ne finit pas ; dès le matin de ce jour nouveau nous te prions : que la clarté de ta présence, en chassant la nuit du péché, illumine nos cœurs. {conclusion:christ}
 
 middleOfDay:
   psalmody:
@@ -150,7 +150,7 @@ middleOfDay:
       V/ Arrêtez, sachez que je suis Dieu,
       je domine les nations, je domine la terre.
     oration: |-
-      Dieu d’amour, transforme-nous par ton Esprit d’amour : que nos pensées deviennent tes pensées et nous aurons pour nos frères et pour toi un même amour.
+      Dieu d’amour, transforme-nous par ton Esprit d’amour : que nos pensées deviennent tes pensées et nous aurons pour nos frères et pour toi un même amour. {conclusion:christ}
   sexte:
     reading:
       biblicalReference: Rm 15, 5-7
@@ -158,7 +158,7 @@ middleOfDay:
     responsory: |-
       V/ Le Seigneur aime son peuple,
       il donne aux humbles l’éclat de la victoire.
-    oration: Seigneur, foyer brûlant de charité, accorde-nous une telle ferveur que nous soyons capables de t’aimer plus que tout et d’aimer nos frères à cause de toi. Par Jésus, le Christ, notre Seigneur. Amen.
+    oration: Seigneur, foyer brûlant de charité, accorde-nous une telle ferveur que nous soyons capables de t’aimer plus que tout et d’aimer nos frères à cause de toi. {conclusion:christ}
   none:
     reading:
       biblicalReference: Ph 4, 8.9b
@@ -166,7 +166,7 @@ middleOfDay:
     responsory: |-
       V/ Je t’exalterai, mon Dieu, mon Roi ;
       je bénirai ton nom toujours et à jamais !
-    oration: Écoute-nous, Seigneur, et accorde-nous la paix profonde que nous te demandons. Ainsi, en te cherchant tous les jours de notre vie, et soutenus par la prière de la Vierge Marie, nous parviendrons sans encombre jusqu’à toi.
+    oration: Écoute-nous, Seigneur, et accorde-nous la paix profonde que nous te demandons. Ainsi, en te cherchant tous les jours de notre vie, et soutenus par la prière de la Vierge Marie, nous parviendrons sans encombre jusqu’à toi. {conclusion:christ}
 mass:
 - massType: DAY_MASS
   readingParts:
@@ -208,49 +208,49 @@ mass:
         « Donne à ton serviteur un cœur attentif pour qu’il sache gouverner ton peuple »
       content: |-
         En ces jours-là,
-         le roi Salomon se rendit à Gabaon,
-        qui était alors le lieu sacré le plus important,
-        pour y offrir un sacrifice ;
-        il immola sur l’autel un millier de bêtes en holocauste.
-         À Gabaon, pendant la nuit, le Seigneur lui apparut en songe.
+        le roi Salomon se rendit à Gabaon,
+        >qui était alors le lieu sacré le plus important,
+        >pour y offrir un sacrifice ;
+        >il immola sur l’autel un millier de bêtes en holocauste.
+        À Gabaon, pendant la nuit, le Seigneur lui apparut en songe.
         Dieu lui dit :
-        « Demande ce que je dois te donner. »
-         Salomon répondit :
-        « Tu as traité ton serviteur David, mon père,
-        avec une grande fidélité,
-        lui qui a marché en ta présence
-        dans la loyauté, la justice et la droiture de cœur envers toi.
-        Tu lui as gardé cette grande fidélité,
-        tu lui as donné un fils qui est assis maintenant sur son trône.
-         Ainsi donc, Seigneur mon Dieu,
-        c’est toi qui m’as fait roi, moi, ton serviteur,
-        à la place de David, mon père ;
-        or, je suis un tout jeune homme,
-        ne sachant comment se comporter,
-         et me voilà au milieu du peuple que tu as élu ;
-        c’est un peuple nombreux,
-        si nombreux qu’on ne peut ni l’évaluer ni le compter.
-         Donne à ton serviteur un cœur attentif
-        pour qu’il sache gouverner ton peuple
-        et discerner le bien et le mal ;
-        sans cela, comment gouverner ton peuple,
-        qui est si important ? »
+        >« Demande ce que je dois te donner. »
+        Salomon répondit :
+        >« Tu as traité ton serviteur David, mon père,
+        >avec une grande fidélité,
+        >lui qui a marché en ta présence
+        >dans la loyauté, la justice et la droiture de cœur envers toi.
+        >Tu lui as gardé cette grande fidélité,
+        >tu lui as donné un fils qui est assis maintenant sur son trône.
+        >Ainsi donc, Seigneur mon Dieu,
+        >c’est toi qui m’as fait roi, moi, ton serviteur,
+        >à la place de David, mon père ;
+        >or, je suis un tout jeune homme,
+        >ne sachant comment se comporter,
+        >et me voilà au milieu du peuple que tu as élu ;
+        >c’est un peuple nombreux,
+        >si nombreux qu’on ne peut ni l’évaluer ni le compter.
+        >Donne à ton serviteur un cœur attentif
+        >pour qu’il sache gouverner ton peuple
+        >et discerner le bien et le mal ;
+        >sans cela, comment gouverner ton peuple,
+        >qui est si important ? »
 
         Cette demande de Salomon plut au Seigneur,
-        qui lui dit :
-         « Puisque c’est cela que tu as demandé,
-        et non pas de longs jours,
-        ni la richesse, ni la mort de tes ennemis,
-        mais puisque tu as demandé le discernement,
-        l’art d’être attentif et de gouverner,
-         je fais ce que tu as demandé :
-        je te donne un cœur intelligent et sage,
-        tel que personne n’en a eu avant toi
-        et que personne n’en aura après toi.
-         De plus, je te donne même ce que tu n’as pas demandé,
-        la richesse et la gloire,
-        si bien que pendant toute ta vie
-        tu n’auras pas d’égal parmi les rois. »
+        >qui lui dit :
+        >« Puisque c’est cela que tu as demandé,
+        >et non pas de longs jours,
+        >ni la richesse, ni la mort de tes ennemis,
+        >mais puisque tu as demandé le discernement,
+        >l’art d’être attentif et de gouverner,
+        >je fais ce que tu as demandé :
+        >je te donne un cœur intelligent et sage,
+        >tel que personne n’en a eu avant toi
+        >et que personne n’en aura après toi.
+        >De plus, je te donne même ce que tu n’as pas demandé,
+        >la richesse et la gloire,
+        >si bien que pendant toute ta vie
+        >tu n’auras pas d’égal parmi les rois. »
   - partType: PSALM
     partContents:
     - biblicalRef: Ps 22 (23), 1-2ab, 2c-3, 4, 5, 6
@@ -322,8 +322,8 @@ mass:
         les Apôtres se réunirent auprès de Jésus,
         et lui annoncèrent tout ce qu’ils avaient fait et enseigné.
         Il leur dit :
-        « Venez à l’écart dans un endroit désert,
-        et reposez-vous un peu. »
+        >« Venez à l’écart dans un endroit désert,
+        >et reposez-vous un peu. »
         De fait, ceux qui arrivaient et ceux qui partaient étaient nombreux,
         et l’on n’avait même pas le temps de manger.
         Alors, ils partirent en barque

@@ -72,7 +72,7 @@ readings:
       toujours plus resplendissante,
       par le Seigneur qui est Esprit.
   oration:
-  - Dieu éternel et tout-puissant, dirige notre vie selon ton amour, afin qu’au nom de ton Fils bien-aimé, nous portions des fruits en abondance.
+  - Dieu éternel et tout-puissant, dirige notre vie selon ton amour, afin qu’au nom de ton Fils bien-aimé, nous portions des fruits en abondance. {conclusion:christ}
 
 morning:
   hymn:
@@ -121,7 +121,7 @@ morning:
       Accorde-nous la grâce
       — de ne faire à personne ce que nous redoutons pour nous.
   oration:
-  - Dieu qui nous as sauvés, exauce-nous ; transforme-nous en disciples de la lumière et en artisans de la vérité ; puisque en naissant de toi nous sommes devenus des fils de lumière, fais que nous sachions te rendre témoignage devant les hommes. Par Jésus Christ, ton Fils, notre Seigneur, qui vit et règne avec toi dans l’unité du Saint-Esprit, Dieu, pour les siècles des siècles. Amen.
+  - Dieu qui nous as sauvés, exauce-nous ; transforme-nous en disciples de la lumière et en artisans de la vérité ; puisque en naissant de toi nous sommes devenus des fils de lumière, fais que nous sachions te rendre témoignage devant les hommes. {conclusion:christ}
 
 middleOfDay:
   psalmody:
@@ -142,7 +142,7 @@ middleOfDay:
     responsory: |-
       V/ Seigneur, enseigne-moi tes voies,
       fais-moi connaître ta route.
-    oration: Père, fidèle en tes promesses, qui as envoyé le Saint-Esprit pour rassembler les hommes divisés par le péché, fais de nous les artisans de ta paix. Par Jésus, le Christ, notre Seigneur. Amen.
+    oration: Père, fidèle en tes promesses, qui as envoyé le Saint-Esprit pour rassembler les hommes divisés par le péché, fais de nous les artisans de ta paix. {conclusion:christ}
   sexte:
     reading:
       biblicalReference: 1P 1, 15-16
@@ -151,7 +151,7 @@ middleOfDay:
     responsory: |-
       V/ Je vêtirai de gloire mes prêtres,
       ses fidèles crieront de joie.
-    oration: Père, au milieu du jour tu nous donnes un temps de repos pour refaire nos corps et nos esprits, accorde-nous de le recevoir dans la reconnaissance et d’en tirer profit pour ton service et celui de nos frères. Par Jésus, le Christ, notre Seigneur. Amen.
+    oration: Père, au milieu du jour tu nous donnes un temps de repos pour refaire nos corps et nos esprits, accorde-nous de le recevoir dans la reconnaissance et d’en tirer profit pour ton service et celui de nos frères. {conclusion:christ}
   none:
     reading:
       biblicalReference: Jc 4, 7-8a.10
@@ -160,7 +160,7 @@ middleOfDay:
     responsory: |-
       V/ Je cherche le Seigneur, il me répond :
       de toutes mes frayeurs, il me délivre.
-    oration: Seigneur Jésus Christ, toi qui étendis les bras sur la croix pour sauver tous les hommes, donne-nous de te plaire en chacun de nos actes pour faire connaître au monde l’œuvre de ton amour. Toi qui vis et règnes pour les siècles des siècles. Amen.
+    oration: Seigneur Jésus Christ, toi qui étendis les bras sur la croix pour sauver tous les hommes, donne-nous de te plaire en chacun de nos actes pour faire connaître au monde l’œuvre de ton amour. {conclusion:son}
 vespers:
   hymn:
   - a-la-mesure-sans-mesure
@@ -212,7 +212,7 @@ vespers:
       Pour nous-mêmes
       et pour ceux qui reposent dans la paix.
   oration:
-  - Seigneur, garde-nous ce soir comme tu nous as gardés tout le jour et fais grandir notre espérance de vivre avec toi dans la lumière sans fin. Par Jésus Christ, ton Fils, notre Seigneur, qui vit et règne avec toi dans l’unité du Saint-Esprit, Dieu, pour les siècles des siècles. Amen.
+  - Seigneur, garde-nous ce soir comme tu nous as gardés tout le jour et fais grandir notre espérance de vivre avec toi dans la lumière sans fin. {conclusion:christ}
 mass:
 - massType: DAY_MASS
   readingParts:
@@ -247,51 +247,51 @@ mass:
         « Parle, Seigneur, ton serviteur écoute »
       content: |-
         En ces jours-là,
-         le jeune Samuel assurait le service du Seigneur
-        en présence du prêtre Éli.
+        le jeune Samuel assurait le service du Seigneur
+        >en présence du prêtre Éli.
         La parole du Seigneur était rare en ces jours-là,
-        et la vision, peu répandue.
-         Un jour, Éli était couché à sa place habituelle
-        – sa vue avait baissé et il ne pouvait plus bien voir.
-         La lampe de Dieu n’était pas encore éteinte.
+        >et la vision, peu répandue.
+        Un jour, Éli était couché à sa place habituelle
+        >– sa vue avait baissé et il ne pouvait plus bien voir.
+        La lampe de Dieu n’était pas encore éteinte.
         Samuel était couché dans le temple du Seigneur,
-        où se trouvait l’arche de Dieu.
-         Le Seigneur appela Samuel, qui répondit :
-        « Me voici ! »
-         Il courut vers le prêtre Éli, et il dit :
-        « Tu m’as appelé, me voici. »
+        >où se trouvait l’arche de Dieu.
+        Le Seigneur appela Samuel, qui répondit :
+        >« Me voici ! »
+        Il courut vers le prêtre Éli, et il dit :
+        >« Tu m’as appelé, me voici. »
         Éli répondit :
-        « Je n’ai pas appelé. Retourne te coucher. »
+        >« Je n’ai pas appelé. Retourne te coucher. »
         L’enfant alla se coucher.
 
         De nouveau, le Seigneur appela Samuel.
         Et Samuel se leva. Il alla auprès d’Éli, et il dit :
-        « Tu m’as appelé, me voici. »
+        >« Tu m’as appelé, me voici. »
         Éli répondit :
-        « Je n’ai pas appelé, mon fils. Retourne te coucher. »
-         Samuel ne connaissait pas encore le Seigneur,
-        et la parole du Seigneur ne lui avait pas encore été révélée.
+        >« Je n’ai pas appelé, mon fils. Retourne te coucher. »
+        Samuel ne connaissait pas encore le Seigneur,
+        >et la parole du Seigneur ne lui avait pas encore été révélée.
 
         De nouveau, le Seigneur appela Samuel.
         Celui-ci se leva. Il alla auprès d’Éli, et il dit :
-        « Tu m’as appelé, me voici. »
+        >« Tu m’as appelé, me voici. »
         Alors Éli comprit que c’était le Seigneur qui appelait l’enfant,
-         et il lui dit :
-        « Va te recoucher,
-        et s’il t’appelle, tu diras :
-        “Parle, Seigneur, ton serviteur écoute.” »
+        >et il lui dit :
+        >« Va te recoucher,
+        >et s’il t’appelle, tu diras :
+        >>“Parle, Seigneur, ton serviteur écoute.” »
         Samuel alla se recoucher à sa place habituelle.
-         Le Seigneur vint, il se tenait là
-        et il appela comme les autres fois :
-        « Samuel ! Samuel ! »
+        Le Seigneur vint, il se tenait là
+        >et il appela comme les autres fois :
+        >« Samuel ! Samuel ! »
         Et Samuel répondit :
-        « Parle, ton serviteur écoute. »
+        >« Parle, ton serviteur écoute. »
 
         Samuel grandit.
         Le Seigneur était avec lui,
-        et il ne laissa aucune de ses paroles sans effet.
-         Tout Israël, depuis Dane jusqu’à Bershéba,
-        reconnut que Samuel était vraiment un prophète du Seigneur.
+        >et il ne laissa aucune de ses paroles sans effet.
+        Tout Israël, depuis Dane jusqu’à Bershéba,
+        >reconnut que Samuel était vraiment un prophète du Seigneur.
   - partType: PSALM
     partContents:
     - biblicalRef: Ps 104 (105), 1-2, 3-4, 6-7, 8-9
@@ -390,11 +390,11 @@ mass:
         et là il priait.
         Simon et ceux qui étaient avec lui partirent à sa recherche.
         Ils le trouvent et lui disent :
-        « Tout le monde te cherche. »
+        >« Tout le monde te cherche. »
         Jésus leur dit :
-        « Allons ailleurs, dans les villages voisins,
-        afin que là aussi je proclame l’Évangile ;
-        car c’est pour cela que je suis sorti. »
+        >« Allons ailleurs, dans les villages voisins,
+        >afin que là aussi je proclame l’Évangile ;
+        >car c’est pour cela que je suis sorti. »
 
         Et il parcourut toute la Galilée,
         proclamant l’Évangile dans leurs synagogues,

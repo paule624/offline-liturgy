@@ -9,7 +9,7 @@ celebration:
     - virgin-mary
   color: white
 oration:
-  - Dieu tout-puissant, par la maternité virginale de la bienheureuse Marie, tu as offert au genre humain les trésors du salut éternel ; accorde-nous de sentir qu’intervient en notre faveur celle qui nous permit d’accueillir l’auteur de la vie, Jésus Christ, ton Fils, notre Seigneur. Lui qui vit et règne pour les siècles des siècles.
+  - Dieu tout-puissant, par la maternité virginale de la bienheureuse Marie, tu as offert au genre humain les trésors du salut éternel ; accorde-nous de sentir qu’intervient en notre faveur celle qui nous permit d’accueillir l’auteur de la vie, Jésus Christ, ton Fils, notre Seigneur. {conclusion:son-mentioned}
 
 firstVespers:
   psalmody:
@@ -288,15 +288,15 @@ mass:
             « Ils invoqueront mon nom sur les fils d’Israël, et moi, je les bénirai »
           content: |-
             Le Seigneur parla à Moïse. Il dit :
-            « Parle à Aaron et à ses fils. Tu leur diras :
-            Voici en quels termes vous bénirez les fils d’Israël :
-            “Que le Seigneur te bénisse et te garde !
-            Que le Seigneur fasse briller sur toi son visage,
-            qu’il te prenne en grâce !
-            Que le Seigneur tourne vers toi son visage,
-            qu’il t’apporte la paix !”
-            Ils invoqueront ainsi mon nom sur les fils d’Israël,
-            et moi, je les bénirai. »
+            >« Parle à Aaron et à ses fils. Tu leur diras :
+            >Voici en quels termes vous bénirez les fils d’Israël :
+            >>“Que le Seigneur te bénisse et te garde !
+            >>Que le Seigneur fasse briller sur toi son visage,
+            >>qu’il te prenne en grâce !
+            >>Que le Seigneur tourne vers toi son visage,
+            >>qu’il t’apporte la paix !”
+            >Ils invoqueront ainsi mon nom sur les fils d’Israël,
+            >et moi, je les bénirai. »
     - partType: PSALM
       partContents:
         - biblicalRef: Ps 66 (67), 2b-3, 5abd, 7.8b

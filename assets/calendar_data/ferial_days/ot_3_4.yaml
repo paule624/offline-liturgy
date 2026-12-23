@@ -70,7 +70,7 @@ readings:
       en toute condition, soyez dans l’action de grâce.
   oration:
   - |-
-    Sois favorable à tes fidèles, Seigneur et multiplie les dons de ta grâce : entretiens en eux la foi, l’espérance et la charité, pour qu’ils soient attentifs à garder tes commandements.
+    Sois favorable à tes fidèles, Seigneur et multiplie les dons de ta grâce : entretiens en eux la foi, l’espérance et la charité, pour qu’ils soient attentifs à garder tes commandements. {conclusion:christ}
 
 morning:
   hymn:
@@ -120,7 +120,7 @@ morning:
       Rends-nous sensibles aux besoins de nos frères : 
       — que notre charité se fasse inventive.
   oration:
-  - Nous t’en prions, Dieu de miséricorde, sur les hommes qui n’ont pas reçu ta lumière, fais lever ton soleil, Jésus, le Christ, notre Seigneur.
+  - Nous t’en prions, Dieu de miséricorde, sur les hommes qui n’ont pas reçu ta lumière, fais lever ton soleil, Jésus, le Christ, notre Seigneur. {conclusion:son-mentioned}
 
 middleOfDay:
   psalmody:
@@ -142,7 +142,7 @@ middleOfDay:
       V/ Tu es le Dieu qui accomplis la merveille,
       tu fais connaître chez les peuples ta force.
     oration: |-
-      Père saint, nous rappelant cette heure où l’Esprit descendit sur les Apôtres, nous te prions : fais-nous vivre tout au long de cette journée de l’amour révélé par ton Fils, Jésus, le Christ, notre Seigneur. Amen.
+      Père saint, nous rappelant cette heure où l’Esprit descendit sur les Apôtres, nous te prions : fais-nous vivre tout au long de cette journée de l’amour révélé par ton Fils, Jésus, le Christ, notre Seigneur. {conclusion:son-mentioned}
   sexte:
     reading:
       biblicalReference: Dt 4, 7
@@ -151,7 +151,7 @@ middleOfDay:
       V/ Le Seigneur est proche de ceux qui l’invoquent,
       il écoute leur cri, il les sauve.
     oration: |-
-      Dieu éternel et tout-puissant, en qui rien n’est sombre ni obscur, communique ta lumière à nos cœurs : en recevant ta loi et tes préceptes, nous marcherons sur ta route d’un cœur léger. Par Jésus, le Christ, notre Seigneur. Amen.
+      Dieu éternel et tout-puissant, en qui rien n’est sombre ni obscur, communique ta lumière à nos cœurs : en recevant ta loi et tes préceptes, nous marcherons sur ta route d’un cœur léger. {conclusion:christ}
   none:
     reading:
       biblicalReference: Est 10, 6
@@ -159,7 +159,7 @@ middleOfDay:
     responsory: |-
       V/ Je te rends grâce, Seigneur, car tu m’as exaucé :
       tu es pour moi le salut.
-    oration: Nous t’en prions, Seigneur, que la passion de ton Fils unique demeure devant nos yeux et nous fortifie dans les épreuves. Lui Jésus, le Christ, notre Seigneur.
+    oration: Nous t’en prions, Seigneur, que la passion de ton Fils unique demeure devant nos yeux et nous fortifie dans les épreuves. {conclusion:christ}
 vespers:
   hymn:
   - joie-et-lumiere
@@ -204,7 +204,7 @@ vespers:
       Nous te prions pour ceux qui sont partis : 
       — qu’ils marchent sur la terre des vivants.
   oration:
-  - Nous te bénissons, Seigneur, pour ce jour que tu nous as donné ; et nous te supplions de nous pardonner pour le mal que nous avons commis.
+  - Nous te bénissons, Seigneur, pour ce jour que tu nous as donné ; et nous te supplions de nous pardonner pour le mal que nous avons commis. {conclusion:christ}
 mass:
 - massType: DAY_MASS
   readingParts:
@@ -245,37 +245,37 @@ mass:
         « Qui suis-je donc, Seigneur, et qu’est-ce que ma maison ? »
       content: |-
         Lorsque le prophète Nathan eut transmis à David
-        les promesses de Dieu,
-         le roi David vint s’asseoir en présence du Seigneur.
+        >les promesses de Dieu,
+        >le roi David vint s’asseoir en présence du Seigneur.
         Il dit :
-        « Qui suis-je donc, Seigneur,
-        et qu’est-ce que ma maison,
-        pour que tu m’aies conduit jusqu’ici ?
-         Mais cela ne te paraît pas encore suffisant, Seigneur,
-        et tu adresses une parole à la maison de ton serviteur
-        pour un avenir lointain.
-        Est-ce là, Seigneur Dieu, la destinée de l’homme ?
-         Pour toi, tu as établi à jamais ton peuple Israël,
-        et toi, Seigneur, tu es devenu son Dieu.
-         Maintenant donc, Seigneur Dieu,
-        la parole que tu as dite au sujet de ton serviteur et de sa maison,
-        tiens-la pour toujours, et agis selon ce que tu as dit.
-         Que ton nom soit exalté pour toujours !
-        Que l’on dise :
-        “Le Seigneur de l’univers est le Dieu d’Israël”,
-        et la maison de ton serviteur David sera stable en ta présence.
-         Oui, c’est toi, Seigneur de l’univers, Dieu d’Israël,
-        qui as fait cette révélation à ton serviteur :
-        “Je te bâtirai une maison.”
-        C’est pourquoi ton serviteur ose t’adresser cette prière :
-         Seigneur, c’est toi qui es Dieu,
-        tes paroles sont vérité,
-        et tu as fait cette magnifique promesse à ton serviteur.
-         Daigne bénir la maison de ton serviteur,
-        afin qu’elle soit pour toujours en ta présence.
-        Car toi, Seigneur Dieu, tu as parlé,
-        et par ta bénédiction
-        la maison de ton serviteur sera bénie pour toujours. »
+        >« Qui suis-je donc, Seigneur,
+        >et qu’est-ce que ma maison,
+        >pour que tu m’aies conduit jusqu’ici ?
+        >Mais cela ne te paraît pas encore suffisant, Seigneur,
+        >et tu adresses une parole à la maison de ton serviteur
+        >pour un avenir lointain.
+        >Est-ce là, Seigneur Dieu, la destinée de l’homme ?
+        >Pour toi, tu as établi à jamais ton peuple Israël,
+        >et toi, Seigneur, tu es devenu son Dieu.
+        >Maintenant donc, Seigneur Dieu,
+        >la parole que tu as dite au sujet de ton serviteur et de sa maison,
+        >tiens-la pour toujours, et agis selon ce que tu as dit.
+        >Que ton nom soit exalté pour toujours !
+        >Que l’on dise :
+        >>“Le Seigneur de l’univers est le Dieu d’Israël”,
+        >et la maison de ton serviteur David sera stable en ta présence.
+        >Oui, c’est toi, Seigneur de l’univers, Dieu d’Israël,
+        >qui as fait cette révélation à ton serviteur :
+        >>“Je te bâtirai une maison.”
+        >C’est pourquoi ton serviteur ose t’adresser cette prière :
+        >Seigneur, c’est toi qui es Dieu,
+        >tes paroles sont vérité,
+        >et tu as fait cette magnifique promesse à ton serviteur.
+        >Daigne bénir la maison de ton serviteur,
+        >afin qu’elle soit pour toujours en ta présence.
+        >Car toi, Seigneur Dieu, tu as parlé,
+        >et par ta bénédiction
+        >la maison de ton serviteur sera bénie pour toujours. »
   - partType: PSALM
     partContents:
     - biblicalRef: Ps 23 (24), 1-2, 3-4ab, 5-6
@@ -347,24 +347,24 @@ mass:
       content: |-
         En ce temps-là,
         Jésus disait à la foule :
-        « Est-ce que la lampe est apportée
-        pour être mise sous le boisseau ou sous le lit ?
-        N’est-ce pas pour être mise sur le lampadaire ?
-        Car rien n’est caché,
-        sinon pour être manifesté ;
-        rien n’a été gardé secret,
-        sinon pour venir à la clarté.
-        Si quelqu’un a des oreilles pour entendre,
-        qu’il entende ! »
+        >« Est-ce que la lampe est apportée
+        >pour être mise sous le boisseau ou sous le lit ?
+        >N’est-ce pas pour être mise sur le lampadaire ?
+        >Car rien n’est caché,
+        >sinon pour être manifesté ;
+        >rien n’a été gardé secret,
+        >sinon pour venir à la clarté.
+        >Si quelqu’un a des oreilles pour entendre,
+        >qu’il entende ! »
         Il leur disait encore :
-        « Faites attention à ce que vous entendez !
-        La mesure que vous utilisez
-        sera utilisée aussi pour vous,
-        et il vous sera donné encore plus.
-        Car celui qui a,
-        on lui donnera ;
-        celui qui n’a pas,
-        on lui enlèvera même ce qu’il a. »
+        >« Faites attention à ce que vous entendez !
+        >La mesure que vous utilisez
+        >sera utilisée aussi pour vous,
+        >et il vous sera donné encore plus.
+        >Car celui qui a,
+        >on lui donnera ;
+        >celui qui n’a pas,
+        >on lui enlèvera même ce qu’il a. »
   prefaceList:
   - common_preface_1
   - common_preface_2

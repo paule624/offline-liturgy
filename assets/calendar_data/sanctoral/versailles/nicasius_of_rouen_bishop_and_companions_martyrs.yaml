@@ -9,7 +9,7 @@ celebration:
 
 oration:
   - |-
-    Seigneur, tu as voulu que saint Nicaise et ses compagnons apportent la lumière de l’Évangile dans la région où nous habitons ; puisque nous tenons de leur témoignage le nom de chrétiens, fais que nous conformions toute notre vie à la foi de notre cœur.
+    Seigneur, tu as voulu que saint Nicaise et ses compagnons apportent la lumière de l’Évangile dans la région où nous habitons ; puisque nous tenons de leur témoignage le nom de chrétiens, fais que nous conformions toute notre vie à la foi de notre cœur. {conclusion:christ}
 
 mass:
   - massType: DAY_MASS
@@ -34,8 +34,8 @@ mass:
               nous vous exhortons encore
               à ne pas laisser sans effet la grâce reçue de lui.
               Car il dit dans l’Écriture :
-              %Au moment favorable je t’ai exaucé,
-              au jour du salut je t’ai secouru.%
+              >%Au moment favorable je t’ai exaucé,
+              >au jour du salut je t’ai secouru.%
               Le voici maintenant le moment favorable,
               le voici maintenant le jour du salut.
               Pour que notre ministère ne soit pas exposé à la critique,

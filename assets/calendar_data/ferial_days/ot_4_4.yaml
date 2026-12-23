@@ -67,7 +67,7 @@ readings:
       Nous avons cru, nous aussi, au Christ Jésus,
       afin d’être justifiés par la foi au Christ.
   oration:
-  - Dieu puissant, de qui vient tout don parfait, enracine en nos cœurs l’amour de ton nom ; resserre nos liens avec toi, pour développer ce qui est bon en nous ; veille sur nous avec sollicitude, pour protéger ce que tu as fait grandir.
+  - Dieu puissant, de qui vient tout don parfait, enracine en nos cœurs l’amour de ton nom ; resserre nos liens avec toi, pour développer ce qui est bon en nous ; veille sur nous avec sollicitude, pour protéger ce que tu as fait grandir. {conclusion:christ}
 
 morning:
   hymn:
@@ -129,7 +129,7 @@ morning:
       pour les bienfaits de la pluie et des vents,
       invoquons le Seigneur qui gouverne le monde.
   oration:
-  - Donne à ceux qui te prient, Seigneur, l’abondance de ta grâce. Avec ton aide, qu’ils suivent tes commandements pour y trouver dès maintenant leur bonheur, pour en recevoir, dans l’éternité, ta joie.
+  - Donne à ceux qui te prient, Seigneur, l’abondance de ta grâce. Avec ton aide, qu’ils suivent tes commandements pour y trouver dès maintenant leur bonheur, pour en recevoir, dans l’éternité, ta joie. {conclusion:christ}
 
 middleOfDay:
   psalmody:
@@ -152,7 +152,7 @@ middleOfDay:
       V/ Je garde le Seigneur devant moi sans relâche ;
       il est à ma droite : je suis inébranlable.
     oration: |-
-      Père saint, en cette heure où l’Esprit descendit sur les Apôtres, nous te prions : fais-nous vivre tout au long de cette journée de l’amour révélé par ton Fils, Jésus, le Christ, notre Seigneur. Amen.
+      Père saint, en cette heure où l’Esprit descendit sur les Apôtres, nous te prions : fais-nous vivre tout au long de cette journée de l’amour révélé par ton Fils, Jésus, le Christ, notre Seigneur. {conclusion:son-mentioned}
   sexte:
     reading:
       biblicalReference: Sg 1, 1-2
@@ -161,7 +161,7 @@ middleOfDay:
       V/ Fais confiance au Seigneur, agis bien,
       habite la terre et reste fidèle.
     oration: |-
-      Dieu éternel et tout-puissant, en qui rien n’est sombre ni obscur, communique ta lumière à nos cœurs : en recevant ta loi et tes préceptes, nous marcherons sur ta route d’un cœur léger. Par Jésus, le Christ, notre Seigneur. Amen.
+      Dieu éternel et tout-puissant, en qui rien n’est sombre ni obscur, communique ta lumière à nos cœurs : en recevant ta loi et tes préceptes, nous marcherons sur ta route d’un cœur léger. {conclusion:christ}
   none:
     reading:
       biblicalReference: He 12, 1b-2
@@ -170,7 +170,7 @@ middleOfDay:
       V/ J’espère le Seigneur de toute mon âme ;
       je l’espère et j’attends sa parole.
     oration: |-
-      Nous en appelons à toi, Seigneur, toi qui conduis ta créature humaine à travers les conflits de ce monde : fais aboutir les volontés de paix de notre temps, afin que tous les hommes puissent vivre heureux et te louer pour l’amour que tu donnes.
+      Nous en appelons à toi, Seigneur, toi qui conduis ta créature humaine à travers les conflits de ce monde : fais aboutir les volontés de paix de notre temps, afin que tous les hommes puissent vivre heureux et te louer pour l’amour que tu donnes. {conclusion:christ}
 vespers:
   hymn:
   - o-pere
@@ -227,7 +227,7 @@ vespers:
       invoquons le Seigneur des esprits
       et le Juge de toute chair.
   oration:
-  - Seigneur Dieu, tu nous as donné ton Fils pour qu’il soit avec nous jusqu’à la fin du monde ; augmente notre foi pour qu’au milieu des épreuves nous discernions sa présence et son action.
+  - Seigneur Dieu, tu nous as donné ton Fils pour qu’il soit avec nous jusqu’à la fin du monde ; augmente notre foi pour qu’au milieu des épreuves nous discernions sa présence et son action. {conclusion:son-mentioned}
 mass:
 - massType: DAY_MASS
   readingParts:
@@ -249,7 +249,7 @@ mass:
         que les fils d’Israël demandèrent à ne plus entendre.
         Le spectacle était si effrayant
         que Moïse dit :
-        %Je suis effrayé et tremblant%.
+        >%Je suis effrayé et tremblant%.
 
         Mais vous êtes venus vers la montagne de Sion
         et vers la ville du Dieu vivant, la Jérusalem céleste,
@@ -270,30 +270,30 @@ mass:
       content: |-
         Comme les jours de David approchaient de leur fin,
         il exprima ses volontés à son fils Salomon :
-         « Je m’en vais par le chemin de tout le monde.
+        « Je m’en vais par le chemin de tout le monde.
         Sois fort, sois un homme courageux !
-         Tu garderas les observances du Seigneur ton Dieu,
-        en marchant dans ses chemins.
+        Tu garderas les observances du Seigneur ton Dieu,
+        >en marchant dans ses chemins.
         Tu observeras ses décrets, ses commandements,
-        ses ordonnances et ses édits,
-        selon ce qui est écrit dans la loi de Moïse.
+        >ses ordonnances et ses édits,
+        >selon ce qui est écrit dans la loi de Moïse.
         Ainsi tu réussiras
-        dans tout ce que tu feras et entreprendras,
-         et le Seigneur réalisera cette parole qu’il m’a dite :
-        “Si tes fils veillent à suivre leur chemin
-        en marchant devant moi avec loyauté,
-        de tout leur cœur et de toute leur âme,
-        jamais tes descendants ne seront écartés
-        du trône d’Israël.”
+        >dans tout ce que tu feras et entreprendras,
+        >et le Seigneur réalisera cette parole qu’il m’a dite :
+        >>“Si tes fils veillent à suivre leur chemin
+        >>en marchant devant moi avec loyauté,
+        >>de tout leur cœur et de toute leur âme,
+        >>jamais tes descendants ne seront écartés
+        >>du trône d’Israël.”
 
         David mourut,
         il reposa avec ses pères,
-        et il fut enseveli dans la Cité de David.
-         Le règne de David sur Israël avait duré quarante ans :
-        il avait régné sept ans à Hébron,
-        et trente-trois ans à Jérusalem.
-         Salomon prit possession du trône de David son père,
-        et sa royauté fut solidement établie.
+        >et il fut enseveli dans la Cité de David.
+        Le règne de David sur Israël avait duré quarante ans :
+        >il avait régné sept ans à Hébron,
+        >et trente-trois ans à Jérusalem.
+        Salomon prit possession du trône de David son père,
+        >et sa royauté fut solidement établie.
   - partType: PSALM
     partContents:
     - biblicalRef: Ps 47 (48), 2-3a, 3b-4, 9, 10-11
@@ -363,15 +363,15 @@ mass:
         mais seulement un bâton ;
         pas de pain, pas de sac,
         pas de pièces de monnaie dans leur ceinture.
-        « Mettez des sandales,
-        ne prenez pas de tunique de rechange. »
+        >« Mettez des sandales,
+        >ne prenez pas de tunique de rechange. »
         Il leur disait encore :
-        « Quand vous avez trouvé l’hospitalité dans une maison,
-        restez-y jusqu’à votre départ.
-        Si, dans une localité,
-        on refuse de vous accueillir et de vous écouter,
-        partez et secouez la poussière de vos pieds :
-        ce sera pour eux un témoignage. »
+        >« Quand vous avez trouvé l’hospitalité dans une maison,
+        >restez-y jusqu’à votre départ.
+        >Si, dans une localité,
+        >on refuse de vous accueillir et de vous écouter,
+        >partez et secouez la poussière de vos pieds :
+        >ce sera pour eux un témoignage. »
         Ils partirent,
         et proclamèrent qu’il fallait se convertir.
         Ils expulsaient beaucoup de démons,

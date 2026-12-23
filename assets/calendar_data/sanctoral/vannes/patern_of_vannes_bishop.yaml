@@ -13,7 +13,7 @@ invitatory:
     - Louange à toi, Seigneur Jésus, notre pasteur et notre guide, alléluia !
 
 oration:
-  - Pasteur éternel, tu as mis saint Patern à la tête de ton peuple pour le nourrir de ta parole et le guider par son exemple ; à sa prière, garde les pasteurs de cette Église, garde le troupeau qui leur est confié et guide-les sur le chemin du salut.
+  - Pasteur éternel, tu as mis saint Patern à la tête de ton peuple pour le nourrir de ta parole et le guider par son exemple ; à sa prière, garde les pasteurs de cette Église, garde le troupeau qui leur est confié et guide-les sur le chemin du salut. {conclusion:christ}
 
 readings:
   hymn:
@@ -198,24 +198,24 @@ mass:
         depuis Milet, Paul envoya un message à Éphèse
         pour convoquer les Anciens de cette Église.
         Quand ils furent arrivés auprès de lui, il leur adressa la parole :
-        « Veillez sur vous-mêmes, et sur tout le troupeau
-        dont l’Esprit Saint vous a établis responsables,
-        pour être les pasteurs de l’Église de Dieu,
-        qu’il s’est acquise par son propre sang.
-        Moi, je sais qu’après mon départ,
-        des loups redoutables s’introduiront chez vous
-        et n’épargneront pas le troupeau.
-        Même du milieu de vous surgiront des hommes qui tiendront des discours pervers
-        pour entraîner les disciples à leur suite.
-        Soyez donc vigilants,
-        et souvenez-vous que, durant trois ans, nuit et jour,
-        je n’ai cessé, dans les larmes,
-        de reprendre chacun d’entre vous.
-        Et maintenant, je vous confie à Dieu
-        et à la parole de sa grâce,
-        lui qui a le pouvoir de construire l’édifice
-        et de donner à chacun l’héritage
-        en compagnie de tous ceux qui ont été sanctifiés. »
+        >« Veillez sur vous-mêmes, et sur tout le troupeau
+        >dont l’Esprit Saint vous a établis responsables,
+        >pour être les pasteurs de l’Église de Dieu,
+        >qu’il s’est acquise par son propre sang.
+        >Moi, je sais qu’après mon départ,
+        >des loups redoutables s’introduiront chez vous
+        >et n’épargneront pas le troupeau.
+        >Même du milieu de vous surgiront des hommes qui tiendront des discours pervers
+        >pour entraîner les disciples à leur suite.
+        >Soyez donc vigilants,
+        >et souvenez-vous que, durant trois ans, nuit et jour,
+        >je n’ai cessé, dans les larmes,
+        >de reprendre chacun d’entre vous.
+        >Et maintenant, je vous confie à Dieu
+        >et à la parole de sa grâce,
+        >lui qui a le pouvoir de construire l’édifice
+        >et de donner à chacun l’héritage
+        >en compagnie de tous ceux qui ont été sanctifiés. »
         Quand Paul eut ainsi parlé,
         il s’agenouilla et pria avec eux tous.
   - partType: PSALM
@@ -260,27 +260,27 @@ mass:
       acclamationAntiphonReference: Ps 99, 3
       content: |-
         En ce temps-là, Jésus disait :
-        « Moi, je suis le bon pasteur, le vrai berger,
-        qui donne sa vie pour ses brebis.
+        >« Moi, je suis le bon pasteur, le vrai berger,
+        >qui donne sa vie pour ses brebis.
         Le berger mercenaire n’est pas le pasteur,
-        les brebis ne sont pas à lui :
-        s’il voit venir le loup,
-        il abandonne les brebis et s’enfuit ;
-        le loup s’en empare et les disperse.
+        >les brebis ne sont pas à lui :
+        >s’il voit venir le loup,
+        >il abandonne les brebis et s’enfuit ;
+        >le loup s’en empare et les disperse.
         Ce berger n’est qu’un mercenaire,
-        et les brebis ne comptent pas vraiment pour lui.
+        >et les brebis ne comptent pas vraiment pour lui.
         Moi, je suis le bon pasteur ;
-        je connais mes brebis,
-        et mes brebis me connaissent,
-        comme le Père me connaît,
-        et que je connais le Père ;
-        et je donne ma vie pour mes brebis.
+        >je connais mes brebis,
+        >et mes brebis me connaissent,
+        >comme le Père me connaît,
+        >et que je connais le Père ;
+        >et je donne ma vie pour mes brebis.
         J’ai encore d’autres brebis,
-        qui ne sont pas de cet enclos :
-        celles-là aussi, il faut que je les conduise.
+        >qui ne sont pas de cet enclos :
+        >celles-là aussi, il faut que je les conduise.
         Elles écouteront ma voix :
-        il y aura un seul troupeau
-        et un seul pasteur.
+        >il y aura un seul troupeau
+        >et un seul pasteur. »
   offeringPrayer:
   - |-
     Sois favorable à notre prière, Dieu tout-puissant : *

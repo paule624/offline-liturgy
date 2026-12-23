@@ -98,7 +98,7 @@ const Map<String, String> liturgyLabels = {
   "officeIntroductionLent":
       "V/ Dieu, viens à mon aide.\nR/ Seigneur, à notre secours.\n\nGloire au Père, et au Fils, et au Saint-Esprit,\nau Dieu qui est, qui était et qui vient,\npour les siècles des siècles.\nAmen.",
   "invitatoryIntroduction":
-      "V/ Seigneur, ouvre mes lèvres.\nR/ Et ma bouche publiera ta louange.",
+      "R/ Seigneur, ouvre mes lèvres.\nV/ Et ma bouche publiera ta louange.",
   "officeBenediction":
       "[rubric]Si l’office est présidé par un prêtre ou un diacre :[/rubric]\nV/ Le Seigneur soit avec vous.\nR/ Et avec votre esprit.\n\nQue Dieu tout-puissant vous bénisse,\nle Père, et le Fils, et le Saint-Esprit. Amen.\n\nV/ Bénissons le Seigneur.\nR/ Nous rendons grâce à Dieu.\n\n[rubric]Si l’office n’est pas présidé par un prêtre ou un diacre, et dans la récitation privée :[/rubric]\nQue le Seigneur nous bénisse,\nqu’il nous garde de tout mal\net nous conduise à la vie éternelle.\nAmen.\n\n[rubric]ou bien :[/rubric]\nQue le Dieu de l’espérance vous remplisse\nde toute joie et de toute paix\ndans la foi. Amen",
   "shortBlessing": "V/ Bénissons le Seigneur.\nR/ Nous rendons grâce à Dieu.",
@@ -159,7 +159,7 @@ const Map<String, String> readingsTypeLabels = {
   'READING_5': 'Cinquième lecture',
   'READING_6': 'Sixième lecture',
   'READING_7': 'Septième lecture',
-  'EPISTLE': "Épître",
+  'EPISTLE': "Épitre",
   'PSALM': 'Psaume',
   'CANTICLE': 'Cantique',
   'ALLELUIA': 'Acclamation de l’Évangile',
@@ -182,4 +182,30 @@ const Map<String, String> massTypeLabels = {
   'CELEBRATION_OF_THE_PASSION': 'Célébration de la Passion',
   'PROCESSION_WITH_PALMS': 'Procession des Rameaux',
   'MASS_OF_THE_PASSION': 'Messe de la Passion'
+};
+
+/// Conclusions of the orations of the Divine Office, keyed by the code written
+/// in the data as a `{conclusion:<code>}` marker (see
+/// lib/tools/oration_conclusion.dart), then by `long` (Lauds and Vespers) or
+/// `short` (Office of Readings and the little hours, Compline included).
+/// - `christ`: the usual conclusion;
+/// - `son-mentioned`: the prayer is addressed to the Father but mentions the
+///   Son at its end;
+/// - `son`: the prayer is addressed to the Son.
+const Map<String, Map<String, String>> orationConclusions = {
+  'christ': {
+    'long':
+        'Par Jésus Christ, ton Fils, notre Seigneur, qui vit et règne avec toi dans l’unité du Saint-Esprit, Dieu, pour les siècles des siècles.',
+    'short': 'Par Jésus, le Christ, notre Seigneur.',
+  },
+  'son-mentioned': {
+    'long':
+        'Lui qui vit et règne avec toi dans l’unité du Saint-Esprit, Dieu, pour les siècles des siècles.',
+    'short': 'Lui qui vit et règne pour les siècles des siècles.',
+  },
+  'son': {
+    'long':
+        'Toi qui vis et règnes avec le Père dans l’unité du Saint-Esprit, Dieu, pour les siècles des siècles.',
+    'short': 'Toi qui vis et règnes pour les siècles des siècles.',
+  },
 };

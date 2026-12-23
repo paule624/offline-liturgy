@@ -4223,6 +4223,14 @@
     "dir": "sanctoral",
     "title": "Saint Pierre Orseolo"
   },
+  "reims/all_saints_of_the_diocese": {
+    "color": "white",
+    "commons": [
+      "saints"
+    ],
+    "dir": "sanctoral",
+    "title": "Tous les saints de l’archidiocèse de Reims"
+  },
   "reims/anniversary_of_the_dedication_of_the_cathedral": {
     "color": "white",
     "commons": [
@@ -4231,6 +4239,22 @@
     ],
     "dir": "sanctoral",
     "title": "Dédicace de la cathédrale Notre-Dame de Reims"
+  },
+  "reims/nicasius_of_reims_bishop_and_companions_martyrs": {
+    "color": "red",
+    "commons": [
+      "martyrs"
+    ],
+    "dir": "sanctoral",
+    "title": "Saint Nicaise"
+  },
+  "reims/remigius_of_reims_bishop": {
+    "color": "white",
+    "commons": [
+      "pastors_bishop"
+    ],
+    "dir": "sanctoral",
+    "title": "Saint Remi"
   },
   "reims/sixtus_and_saint_sinnicius_bishops": {
     "color": "white",
@@ -5751,7 +5775,7 @@
     "title": "Saintes Perpétue et Félicité"
   },
   "roman/peter_canisius_priest": {
-    "color": "red",
+    "color": "white",
     "commons": [
       "pastors",
       "pastors_doctors"

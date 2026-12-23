@@ -37,7 +37,7 @@ readings:
       subtitle: « Vivante est la parole de Dieu et efficace ».
       content: |-
         %Vivante est la parole de Dieu, efficace, et plus acérée qu’une épée à deux tranchants.% La puissance et la sagesse que renferme la parole de Dieu se manifestent dans ce passage à ceux qui cherchent le Christ, lui-même : Verbe, puissance et sagesse de Dieu. Le Verbe, de même éternité que le Père, et avec lui dès le principe, s’est révélé aux Apôtres à l’époque fixée par lui. Ensuite les Apôtres l’ont annoncé au monde, et la foi des peuples croyants l’a reçu en toute humilité. Il est donc le Verbe auprès du Père, le Verbe en la bouche des Apôtres, le Verbe en nos cœurs. 
-        Et cette parole de Dieu est vivante, puisque le Père lui a donné d’avoir en elle la vie, comme le Père a la vie en lui-même. Aussi n’est-elle pas seulement une parole vivante, mais elle est la vie. C’est ainsi que le Christ se présente lui-même : %Je suis le chemin, la vérité et la vie%. Puisqu’il est vivant, puisqu’il est la vie elle-même, il est également force de vie : %Comme le Père ressuscite les morts et donne la vie, de même le Fils donne la vie à qui il veut.% Donateur de vie, il l’est assurément quand il appelle un mort et le fait sortir du tombeau en lui disant : %Lazare, vient dehors% !
+        Et cette parole de Dieu est vivante, puisque le Père lui a donné d’avoir en elle la vie, comme le Père a la vie en lui-même. Aussi n’est-elle pas seulement une parole vivante, mais elle est la vie. C’est ainsi que le Christ se présente lui-même : %Je suis le chemin, la vérité et la vie%. Puisqu’il est vivant, puisqu’il est la vie elle-même, il est également force de vie : %Comme le Père ressuscite les morts et donne la vie, de même le Fils donne la vie à qui il veut.% Donateur de vie, il l’est assurément quand il appelle un mort et le fait sortir du tombeau en lui disant : %Lazare, viens dehors% !
         Quand on prêche cette Parole, elle donne par cette prédication, à la parole extérieurement audible, la puissance même de sa parole intérieurement perçue. Dès lors, les morts ressuscitent et ce témoignage fait surgir de nouveaux fils d’Abraham. Elle est donc vivante, cette Parole, vivante dans le cœur du Père, vivante sur les lèvres du prédicateur, et vivante dans les cœurs, remplis de foi et d’amour. Et puisque c’est une Parole vivante, nul doute qu’elle ne soit aussi efficace. 
         Elle agit dans la création du monde, dans son gouvernement et dans sa rédemption. Où trouver plus grande efficacité ? puissance plus éclatante ? %Qui dira les merveilles du Seigneur ? Qui fera entendre toute sa gloire ?% L’efficacité de la Parole se manifeste dans ses œuvres, elle se manifeste aussi dans la prédication. Car elle ne revient jamais sans effet, mais elle est source de progrès en toute créature à laquelle elle est envoyée. 
         La Parole est donc efficace, et plus pénétrante qu’une épée à deux tranchants, quand elle est reçue avec foi et amour. En effet, qu’y a-t-il d’impossible pour celui qui croit ? Et qu’y a-t-il de rigoureux pour celui qui aime ? Quand s’élève la voix du Verbe, elle s’enfonce dans le cœur %comme des flèches de combat qui déchirent, comme des clous fichés profondément%, et elle pénètre si loin qu’elle atteint le fond le plus secret. Oui, cette Parole pénètre plus loin qu’une épée à deux tranchants, car il n’est pas de puissance ni de force qui puisse porter de coups aussi sensibles, et l’esprit humain ne peut concevoir de pointe aussi subtile et pénétrante. Toute la sagesse humaine, toute la délicatesse du savoir naturel sont loin d’atteindre son acuité.
@@ -54,7 +54,7 @@ readings:
         les voies mystérieuses de l’amour.
   oration:
     - |-
-      Seigneur, source de tout bien, réponds sans te lasser à notre appel : inspire-nous ce qui est juste, aide-nous à l’accomplir.
+      Seigneur, source de tout bien, réponds sans te lasser à notre appel : inspire-nous ce qui est juste, aide-nous à l’accomplir. {conclusion:christ}
 mass:
 - massType: DAY_MASS
   readingParts:
@@ -67,20 +67,20 @@ mass:
         « Pour mes frères, je souhaiterais être anathème »
       content: |-
         Frères,
-         c’est la vérité que je dis dans le Christ,
-        je ne mens pas,
-        ma conscience m’en rend témoignage dans l’Esprit Saint :
-         j’ai dans le cœur une grande tristesse,
-        une douleur incessante.
-         Moi-même, pour les Juifs, mes frères de race,
-        je souhaiterais être anathème, séparé du Christ :
-         ils sont en effet Israélites,
-        ils ont l’adoption, la gloire, les alliances,
-        la législation, le culte, les promesses de Dieu ;
-         ils ont les patriarches,
-        et c’est de leur race que le Christ est né,
-        lui qui est au-dessus de tout,
-        Dieu béni pour les siècles. Amen.
+        c’est la vérité que je dis dans le Christ,
+        >je ne mens pas,
+        >ma conscience m’en rend témoignage dans l’Esprit Saint :
+        >j’ai dans le cœur une grande tristesse,
+        >une douleur incessante.
+        Moi-même, pour les Juifs, mes frères de race,
+        >je souhaiterais être anathème, séparé du Christ :
+        >ils sont en effet Israélites,
+        >ils ont l’adoption, la gloire, les alliances,
+        >la législation, le culte, les promesses de Dieu ;
+        >ils ont les patriarches,
+        >et c’est de leur race que le Christ est né,
+        >lui qui est au-dessus de tout,
+        >Dieu béni pour les siècles. Amen.
     - biblicalRef: Ph 1, 1-11
       cycle:
       - '2'
@@ -89,36 +89,36 @@ mass:
       content: |-
         Paul et Timothée, serviteurs du Christ Jésus,
         à tous ceux qui sont sanctifiés dans le Christ Jésus
-         et habitent à Philippes,
+        >et habitent à Philippes,
         ainsi qu’aux responsables et aux ministres de l’Église.
         À vous, la grâce et la paix
         de la part de Dieu notre Père
-         et du Seigneur Jésus Christ.
+        >et du Seigneur Jésus Christ.
         Je rends grâce à mon Dieu
-         chaque fois que je fais mémoire de vous.
+        >chaque fois que je fais mémoire de vous.
         À tout moment, chaque fois que je prie pour vous tous,
         c’est avec joie que je le fais,
-         à cause de votre communion avec moi,
-         dès le premier jour jusqu’à maintenant,
-         pour l’annonce de l’Évangile.
+        >à cause de votre communion avec moi,
+        >dès le premier jour jusqu’à maintenant,
+        >pour l’annonce de l’Évangile.
         J’en suis persuadé,
         celui qui a commencé en vous un si beau travail
-         le continuera jusqu’à son achèvement
-         au jour où viendra le Christ Jésus.
+        >le continuera jusqu’à son achèvement
+        >au jour où viendra le Christ Jésus.
         Il est donc juste que j’aie de telles dispositions à l’égard de vous tous,
-         car je vous porte dans mon cœur,
+        >car je vous porte dans mon cœur,
         vous qui communiez tous à la grâce qui m’est faite dans mes chaînes
-         comme dans la défense de l’Évangile et son annonce ferme.
+        >comme dans la défense de l’Évangile et son annonce ferme.
         Oui, Dieu est témoin de ma vive affection pour vous tous
-         dans la tendresse du Christ Jésus.
+        >dans la tendresse du Christ Jésus.
         Et, dans ma prière, je demande
-         que votre amour vous fasse progresser de plus en plus
-         dans la pleine connaissance et en toute clairvoyance
-         pour discerner ce qui est important.
+        >que votre amour vous fasse progresser de plus en plus
+        >dans la pleine connaissance et en toute clairvoyance
+        >pour discerner ce qui est important.
         Ainsi, serez-vous purs et irréprochables
-         pour le jour du Christ,
+        >pour le jour du Christ,
         comblés du fruit de la justice
-         qui s’obtient par Jésus Christ,
+        >qui s’obtient par Jésus Christ,
         pour la gloire et la louange de Dieu.
   - partType: PSALM
     partContents:
@@ -178,24 +178,24 @@ mass:
         moi, je les connais, et elles me suivent.
       content: |-
         Un jour de sabbat,
-        Jésus était entré dans la maison d’un chef des pharisiens
-        pour y prendre son repas,
-        et ces derniers l’observaient.
-         Or voici qu’il y avait devant lui
-        un homme atteint d’hydropisie.
-         Prenant la parole,
-        Jésus s’adressa aux docteurs de la Loi et aux pharisiens
-        pour leur demander :
-        « Est-il permis, oui ou non,
-        de faire une guérison le jour du sabbat ? »
-         Ils gardèrent le silence.
+        >Jésus était entré dans la maison d’un chef des pharisiens
+        >pour y prendre son repas,
+        >et ces derniers l’observaient.
+        Or voici qu’il y avait devant lui
+        >un homme atteint d’hydropisie.
+        Prenant la parole,
+        >Jésus s’adressa aux docteurs de la Loi et aux pharisiens
+        >pour leur demander :
+        >« Est-il permis, oui ou non,
+        >de faire une guérison le jour du sabbat ? »
+        Ils gardèrent le silence.
         Tenant alors le malade, Jésus le guérit et le laissa aller.
-         Puis il leur dit :
-        « Si l’un de vous a un fils ou un bœuf
-        qui tombe dans un puits,
-        ne va-t-il pas aussitôt l’en retirer,
-        même le jour du sabbat ? »
-         Et ils furent incapables de trouver une réponse.
+        Puis il leur dit :
+        >« Si l’un de vous a un fils ou un bœuf
+        >qui tombe dans un puits,
+        >ne va-t-il pas aussitôt l’en retirer,
+        >même le jour du sabbat ? »
+        Et ils furent incapables de trouver une réponse.
   prefaceList:
   - common_preface_1
   - common_preface_2

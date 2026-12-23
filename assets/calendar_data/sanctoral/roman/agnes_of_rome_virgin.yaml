@@ -8,7 +8,7 @@ celebration:
   color: red
 
 oration:
-- Dieu éternel et tout-puissant, tu choisis les créatures les plus faibles pour confondre les puissances du monde ; tandis que nous célébrons l’anniversaire du martyre de sainte Agnès, accorde-nous d’imiter sa fermeté dans la foi.
+- Dieu éternel et tout-puissant, tu choisis les créatures les plus faibles pour confondre les puissances du monde ; tandis que nous célébrons l’anniversaire du martyre de sainte Agnès, accorde-nous d’imiter sa fermeté dans la foi. {conclusion:christ}
 
 readings:
   hymn:
@@ -171,17 +171,17 @@ mass:
       content: |-
         En ce temps-là,
         Jésus disait aux foules :
-        « Le royaume des Cieux est comparable
-        à un trésor caché dans un champ ;
-        l’homme qui l’a découvert le cache de nouveau.
-        Dans sa joie, il va vendre tout ce qu’il possède,
-        et il achète ce champ.
-        Ou encore :
-        Le royaume des Cieux est comparable
-        à un négociant qui recherche des perles fines.
-        Ayant trouvé une perle de grande valeur,
-        il va vendre tout ce qu’il possède,
-        et il achète la perle. »
+        >« Le royaume des Cieux est comparable
+        >à un trésor caché dans un champ ;
+        >l’homme qui l’a découvert le cache de nouveau.
+        >Dans sa joie, il va vendre tout ce qu’il possède,
+        >et il achète ce champ.
+        >Ou encore :
+        >Le royaume des Cieux est comparable
+        >à un négociant qui recherche des perles fines.
+        >Ayant trouvé une perle de grande valeur,
+        >il va vendre tout ce qu’il possède,
+        >et il achète la perle. »
   offeringPrayer: null
   communionAntiphon: null
   prayerAfterCommunion: null

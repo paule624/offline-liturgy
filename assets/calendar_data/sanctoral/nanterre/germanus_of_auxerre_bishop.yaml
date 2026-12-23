@@ -9,7 +9,7 @@ celebration:
 
 oration:
   - |-
-    Seigneur, c’est par l’intermédiaire de l’évêque saint Germain que tu as manifesté tes desseins sur sainte Geneviève ta servante ; à son intercession, donne-nous d’être attentifs à tous les appels que tu fais entendre dans nos vies.
+    Seigneur, c’est par l’intermédiaire de l’évêque saint Germain que tu as manifesté tes desseins sur sainte Geneviève ta servante ; à son intercession, donne-nous d’être attentifs à tous les appels que tu fais entendre dans nos vies. {conclusion:christ}
 
 mass:
   - massType: DAY_MASS
@@ -34,24 +34,24 @@ mass:
             content: |-
               En ce temps-là,
               Jésus prit la parole et dit :
-              « Père, Seigneur du ciel et de la terre,
-              je proclame ta louange :
-              ce que tu as caché aux sages et aux savants,
-              tu l’as révélé aux tout-petits.
-              Oui, Père, tu l’as voulu ainsi dans ta bienveillance.
-              Tout m’a été remis par mon Père ;
-              personne ne connaît le Fils, sinon le Père,
-              et personne ne connaît le Père, sinon le Fils,
-              et celui à qui le Fils veut le révéler.
-              Venez à moi,
-              vous tous qui peinez sous le poids du fardeau,
-              et moi, je vous procurerai le repos.
-              Prenez sur vous mon joug,
-              devenez mes disciples,
-              car je suis doux et humble de cœur,
-              et vous trouverez le repos pour votre âme.
-              Oui, mon joug est facile à porter,
-              et mon fardeau, léger. »
+              >« Père, Seigneur du ciel et de la terre,
+              >je proclame ta louange :
+              >ce que tu as caché aux sages et aux savants,
+              >tu l’as révélé aux tout-petits.
+              >Oui, Père, tu l’as voulu ainsi dans ta bienveillance.
+              >Tout m’a été remis par mon Père ;
+              >personne ne connaît le Fils, sinon le Père,
+              >et personne ne connaît le Père, sinon le Fils,
+              >et celui à qui le Fils veut le révéler.
+              >Venez à moi,
+              >vous tous qui peinez sous le poids du fardeau,
+              >et moi, je vous procurerai le repos.
+              >Prenez sur vous mon joug,
+              >devenez mes disciples,
+              >car je suis doux et humble de cœur,
+              >et vous trouverez le repos pour votre âme.
+              >Oui, mon joug est facile à porter,
+              >et mon fardeau, léger. »
     offeringPrayer:
       - |-
         Accueille, Seigneur, les offrandes que ton peuple te présente en l’honneur de l’évêque saint Germain ; qu’elles nous obtiennent de ta bonté les secours que nous attendons.

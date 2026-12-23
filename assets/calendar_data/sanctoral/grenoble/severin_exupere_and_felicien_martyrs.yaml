@@ -1,14 +1,14 @@
 celebration:
   title: Saints Séverin, Exupère et Félicien
   subtitle: martyrs
-  description: Séverin, Exupère et Félicien, subissent le martyre à Vienne à une date inconnue. Leurs reliques sont transportées au IX^e siècle par saint Barnard à Romans.
+  description: Séverin, Exupère et Félicien subissent le martyre à Vienne à une date inconnue. Leurs reliques sont transportées au IX^e siècle par saint Barnard à Romans.
   commons:
     - martyrs
   color: red
 
 oration: 
 - |-
-  Tu nous réjouis, Seigneur, par la victoire de nos frères dans le Christ, tes saints martyrs Séverin, Exupère et Félicien : qu’elle développe l’énergie de notre foi et nous assure leur protection.
+  Tu nous réjouis, Seigneur, par la victoire de nos frères dans le Christ, tes saints martyrs Séverin, Exupère et Félicien : qu’elle développe l’énergie de notre foi et nous assure leur protection. {conclusion:christ}
 
 readings:
   patristicReading:

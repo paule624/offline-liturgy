@@ -9,7 +9,7 @@ celebration:
 
 oration:
   - |-
-    Tu as appelé, Seigneur, la bienheureuse Isabelle à vivre dans la retraite à l’écoute du Christ ; accorde-nous de te découvrir toujours plus dans la prière, pour nous donner aux autres avec un cœur rempli de toi.
+    Tu as appelé, Seigneur, la bienheureuse Isabelle à vivre dans la retraite à l’écoute du Christ ; accorde-nous de te découvrir toujours plus dans la prière, pour nous donner aux autres avec un cœur rempli de toi. {conclusion:christ}
 
 mass:
   - massType: DAY_MASS
@@ -30,34 +30,34 @@ mass:
               j’ai entendu comme la voix forte
               d’une foule immense dans le ciel,
               qui proclamait :
-              « Alléluia !
-              Le salut, la gloire,
-              la puissance à notre Dieu. »
+              >« Alléluia !
+              >Le salut, la gloire,
+              >la puissance à notre Dieu. »
               Et du Trône sortit une voix qui disait :
-              « Louez notre Dieu,
-              vous tous qui le servez,
-              vous tous qui le craignez,
-              les petits et les grands. »
+              >« Louez notre Dieu,
+              >vous tous qui le servez,
+              >vous tous qui le craignez,
+              >les petits et les grands. »
               Alors j’entendis comme la voix d’une foule immense,
               comme la voix des grandes eaux,
               ou celle de violents coups de tonnerre.
               Elle proclamait :
-              « Alléluia !
-              Il règne, le Seigneur notre Dieu,
-              le Souverain de l’univers.
-              Soyons dans la joie, exultons,
-              et rendons gloire à Dieu !
-              Car elles sont venues,
-              les Noces de l’Agneau,
-              et pour lui son épouse
-              a revêtu sa parure.
-              Un vêtement de lin fin lui a été donné,
-              splendide et pur. »
+              >« Alléluia !
+              >Il règne, le Seigneur notre Dieu,
+              >le Souverain de l’univers.
+              >Soyons dans la joie, exultons,
+              >et rendons gloire à Dieu !
+              >Car elles sont venues,
+              >les Noces de l’Agneau,
+              >et pour lui son épouse
+              >a revêtu sa parure.
+              >Un vêtement de lin fin lui a été donné,
+              >splendide et pur. »
               Car le lin, ce sont les actions justes des saints.
               Puis l’ange me dit :
-              « Écris :
-              Heureux les invités
-              au repas des noces de l’Agneau ! »
+              >« Écris :
+              >Heureux les invités
+              >au repas des noces de l’Agneau ! »
       - partType: PSALM
         partContents:
           - biblicalRef: Ps 148, 1-2.11-14
@@ -75,20 +75,20 @@ mass:
               Il s’assit, et ses disciples s’approchèrent de lui.
               Alors, ouvrant la bouche, il les enseignait.
               Il disait :
-              « Heureux les pauvres de cœur,
-              car le royaume des Cieux est à eux.
+              >« Heureux les pauvres de cœur,
+              >car le royaume des Cieux est à eux.
               Heureux ceux qui pleurent,
-              car ils seront consolés.
+              >car ils seront consolés.
               Heureux les doux,
-              car ils recevront la terre en héritage.
+              >car ils recevront la terre en héritage.
               Heureux ceux qui ont faim et soif de la justice,
-              car ils seront rassasiés.
+              >car ils seront rassasiés.
               Heureux les miséricordieux,
-              car ils obtiendront miséricorde.
+              >car ils obtiendront miséricorde.
               Heureux les cœurs purs,
-              car ils verront Dieu.
+              >car ils verront Dieu.
               Heureux les artisans de paix,
-              car ils seront appelés fils de Dieu.
+              >car ils seront appelés fils de Dieu. »
     offeringPrayer:
       - |-
         Tandis que nous apportons nos présents à ton autel, Seigneur, accorde-nous cet amour filial que tu as donné à la bienheureuse Isabelle. Puissions-nous approcher de ce mystère avec une âme pure et un cœur fervent, pour offrir un sacrifice qui te plaise et qui nous soit profitable.

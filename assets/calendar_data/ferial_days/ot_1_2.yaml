@@ -70,7 +70,7 @@ readings:
       voilà celui qui m’aime, et mon Père l’aimera.
   oration:
   - |-
-    Dieu éternel et tout-puissant, qui régis l’univers du ciel et de la terre : exauce, en ta bonté, les prières de ton peuple et fais à notre temps la grâce de la paix.
+    Dieu éternel et tout-puissant, qui régis l’univers du ciel et de la terre : exauce, en ta bonté, les prières de ton peuple et fais à notre temps la grâce de la paix. {conclusion:christ}
 
 morning:
   hymn:
@@ -120,7 +120,7 @@ morning:
       — à ceux qui nous rencontrent, fais-nous porter la joie.
   oration:
   - |-
-    Seigneur, notre Dieu, tu nous as envoyé ton Fils Jésus : dans nos ténèbres, il a fait jaillir la lumière de sa vie ; qu’il nous réveille maintenant de tout sommeil, qu’il nous relève de toute mort. Grâce à lui, nous vivrons pour toi et nous marcherons vers ton Royaume.
+    Seigneur, notre Dieu, tu nous as envoyé ton Fils Jésus : dans nos ténèbres, il a fait jaillir la lumière de sa vie ; qu’il nous réveille maintenant de tout sommeil, qu’il nous relève de toute mort. Grâce à lui, nous vivrons pour toi et nous marcherons vers ton Royaume. {conclusion:christ}
 
 middleOfDay:
   psalmody:
@@ -142,7 +142,7 @@ middleOfDay:
     responsory: |-
       V/ Le Seigneur donne la grâce, il donne la gloire.
       Heureux qui espère en toi, Seigneur !
-    oration: Dieu qui as répandu ton Esprit Saint sur les Apôtres, envoie-nous ce même Esprit d’amour pour que nous témoignions de toi devant les hommes. Par Jésus, le Christ, notre Seigneur. Amen.
+    oration: Dieu qui as répandu ton Esprit Saint sur les Apôtres, envoie-nous ce même Esprit d’amour pour que nous témoignions de toi devant les hommes. {conclusion:christ}
   sexte:
     reading:
       biblicalReference: Pr 3, 13-15
@@ -150,7 +150,7 @@ middleOfDay:
     responsory: |-
       V/ Seigneur, tu veux au fond de moi la vérité ;
       dans le secret, tu m’apprends la sagesse.
-    oration: Dieu qui as révélé à l’Apôtre Pierre ta volonté de sauver tous les hommes, accorde-nous de déployer toutes nos énergies au service de ce dessein de ton amour. Par Jésus, le Christ, notre Seigneur. Amen.
+    oration: Dieu qui as révélé à l’Apôtre Pierre ta volonté de sauver tous les hommes, accorde-nous de déployer toutes nos énergies au service de ce dessein de ton amour. {conclusion:christ}
   none:
     reading:
       biblicalReference: Jb 5, 17-18
@@ -159,7 +159,7 @@ middleOfDay:
       V/ Agis pour ton serviteur selon ton amour ;
       apprends-moi tes commandements.
     oration: |-
-      Dieu qui as envoyé ton ange au centurion Corneille pour lui montrer le bon chemin, donne-nous de travailler au salut du monde : qu’avec l’humanité tout entière, en communion à ton Église, nous parvenions jusqu’à toi. Par Jésus, le Christ, notre Seigneur. Amen.
+      Dieu qui as envoyé ton ange au centurion Corneille pour lui montrer le bon chemin, donne-nous de travailler au salut du monde : qu’avec l’humanité tout entière, en communion à ton Église, nous parvenions jusqu’à toi. {conclusion:christ}
 vespers:
   hymn:
   - sans-fin-seigneur-dieu-notre-pere
@@ -211,7 +211,7 @@ vespers:
       Accueille tes enfants dans ta demeure éternelle : 
       — qu’ils voient la douceur de ta face.
   oration:
-  - Dieu tout-puissant, qui nous as donné de vivre jusqu’à maintenant, vers toi nous levons les mains pour te rendre ce soir toute grâce reçue ; accepte notre offrande par le Christ notre Seigneur. Lui qui vit et règne avec toi dans l’unité du Saint-Esprit, Dieu, pour les siècles des siècles.
+  - Dieu tout-puissant, qui nous as donné de vivre jusqu’à maintenant, vers toi nous levons les mains pour te rendre ce soir toute grâce reçue ; accepte notre offrande par le Christ notre Seigneur. {conclusion:son-mentioned}
 mass:
 - massType: DAY_MASS
   readingParts:
@@ -226,11 +226,11 @@ mass:
         Ce n’est pas à des anges que Dieu a soumis le monde à venir,
         dont nous parlons.
         Un psaume l’atteste en disant :
-        %Qu’est-ce que l’homme pour que tu penses à lui,
-        le fils d’un homme, que tu en prennes souci ?
-        Tu l’as abaissé un peu au-dessous des anges,
-        tu l’as couronné de gloire et d’honneur ;
-        tu as mis sous ses pieds toutes choses%.
+        >%Qu’est-ce que l’homme pour que tu penses à lui,
+        >le fils d’un homme, que tu en prennes souci ?
+        >Tu l’as abaissé un peu au-dessous des anges,
+        >tu l’as couronné de gloire et d’honneur ;
+        >tu as mis sous ses pieds toutes choses%.
         Quand Dieu lui a tout soumis,
         il n’a rien exclu de cette soumission.
         Maintenant, nous ne voyons pas encore
@@ -250,8 +250,8 @@ mass:
         pour cette raison,
         Jésus n’a pas honte de les appeler ses frères,
         quand il dit :
-        %Je proclamerai ton nom devant mes frères,
-        je te chanterai en pleine assemblée.%
+        >%Je proclamerai ton nom devant mes frères,
+        >je te chanterai en pleine assemblée.%
     - biblicalRef: 1S 1, 9-20
       cycle:
       - '2'
@@ -259,55 +259,55 @@ mass:
         « Le Seigneur se souvint d’Anne, et elle enfanta Samuel »
       content: |-
         En ces jours-là,
-         Anne se leva,
-        après qu’ils eurent mangé et bu à Silo.
+        Anne se leva,
+        >après qu’ils eurent mangé et bu à Silo.
         Le prêtre Éli était assis sur son siège,
-        à l’entrée du sanctuaire du Seigneur.
-         Anne, pleine d’amertume,
-        se mit à prier le Seigneur
-        et pleura abondamment.
-         Elle fit un vœu en disant :
-        « Seigneur de l’univers !
-        Si tu veux bien regarder l’humiliation de ta servante,
-        te souvenir de moi, ne pas m’oublier,
-        et me donner un fils,
-        je le donnerai au Seigneur pour toute sa vie,
-        et le rasoir ne passera pas sur sa tête. »
+        >à l’entrée du sanctuaire du Seigneur.
+        Anne, pleine d’amertume,
+        >se mit à prier le Seigneur
+        >et pleura abondamment.
+        Elle fit un vœu en disant :
+        >« Seigneur de l’univers !
+        >Si tu veux bien regarder l’humiliation de ta servante,
+        >te souvenir de moi, ne pas m’oublier,
+        >et me donner un fils,
+        >je le donnerai au Seigneur pour toute sa vie,
+        >et le rasoir ne passera pas sur sa tête. »
 
         Tandis qu’elle prolongeait sa prière devant le Seigneur,
-        Éli observait sa bouche.
-         Anne parlait dans son cœur :
-        seules ses lèvres remuaient,
-        et l’on n’entendait pas sa voix.
+        >Éli observait sa bouche.
+        Anne parlait dans son cœur :
+        >seules ses lèvres remuaient,
+        >et l’on n’entendait pas sa voix.
         Éli pensa qu’elle était ivre
-         et lui dit :
-        « Combien de temps vas-tu rester ivre ?
-        Cuve donc ton vin ! »
-         Anne répondit :
-        « Non, mon seigneur, je ne suis qu’une femme affligée,
-        je n’ai bu ni vin ni boisson forte ;
-        j’épanche mon âme devant le Seigneur.
-         Ne prends pas ta servante pour une vaurienne :
-        c’est l’excès de mon chagrin et de mon dépit
-        qui m’a fait prier aussi longtemps. »
-         Éli lui répondit :
-        « Va en paix, et que le Dieu d’Israël
-        t’accorde ce que tu lui as demandé. »
-         Anne dit alors :
-        « Que ta servante trouve grâce devant toi ! »
+        >et lui dit :
+        >« Combien de temps vas-tu rester ivre ?
+        >Cuve donc ton vin ! »
+        Anne répondit :
+        >« Non, mon seigneur, je ne suis qu’une femme affligée,
+        >je n’ai bu ni vin ni boisson forte ;
+        >j’épanche mon âme devant le Seigneur.
+        >Ne prends pas ta servante pour une vaurienne :
+        >c’est l’excès de mon chagrin et de mon dépit
+        >qui m’a fait prier aussi longtemps. »
+        Éli lui répondit :
+        >« Va en paix, et que le Dieu d’Israël
+        >t’accorde ce que tu lui as demandé. »
+        Anne dit alors :
+        >« Que ta servante trouve grâce devant toi ! »
         Elle s’en alla, elle se mit à manger,
-        et son visage n’était plus le même.
+        >et son visage n’était plus le même.
 
         Le lendemain, Elcana et les siens se levèrent de bon matin.
         Après s’être prosternés devant le Seigneur,
-        ils s’en retournèrent chez eux, à Rama.
+        >ils s’en retournèrent chez eux, à Rama.
         Elcana s’unit à Anne sa femme,
-        et le Seigneur se souvint d’elle.
-         Anne conçut
-        et, le temps venu, elle enfanta un fils ;
-        elle lui donna le nom de Samuel (c’est-à-dire : Dieu exauce)
-        car, disait-elle,
-        « Je l’ai demandé au Seigneur. »
+        >et le Seigneur se souvint d’elle.
+        Anne conçut
+        >et, le temps venu, elle enfanta un fils ;
+        >elle lui donna le nom de Samuel (c’est-à-dire : Dieu exauce)
+        >car, disait-elle,
+        >« Je l’ai demandé au Seigneur. »
   - partType: PSALM
     partContents:
     - biblicalRef: Ps 8, 2abc.5, 6-7, 8-9
@@ -383,20 +383,20 @@ mass:
         Or, il y avait dans leur synagogue
         un homme tourmenté par un esprit impur,
         qui se mit à crier :
-        « Que nous veux-tu, Jésus de Nazareth ?
-        Es-tu venu pour nous perdre ?
-        Je sais qui tu es :
-        tu es le Saint de Dieu. »
+        >« Que nous veux-tu, Jésus de Nazareth ?
+        >Es-tu venu pour nous perdre ?
+        >Je sais qui tu es :
+        >tu es le Saint de Dieu. »
         Jésus l’interpella vivement :
-        « Tais-toi ! Sors de cet homme. »
+        >« Tais-toi ! Sors de cet homme. »
         L’esprit impur le fit entrer en convulsions,
         puis, poussant un grand cri, sortit de lui.
         Ils furent tous frappés de stupeur
         et se demandaient entre eux :
-        « Qu’est-ce que cela veut dire ?
-        Voilà un enseignement nouveau, donné avec autorité !
-        Il commande même aux esprits impurs,
-        et ils lui obéissent. »
+        >« Qu’est-ce que cela veut dire ?
+        >Voilà un enseignement nouveau, donné avec autorité !
+        >Il commande même aux esprits impurs,
+        >et ils lui obéissent. »
         Sa renommée se répandit aussitôt partout,
         dans toute la région de la Galilée.
   prefaceList:

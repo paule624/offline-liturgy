@@ -78,7 +78,7 @@ readings:
       le voici qui vient, nous le verrons !
   oration:
   - |-
-    Dieu qui as relevé le monde par les abaissements de ton Fils, donne à tes fidèles une joie sainte : tu les as tirés de l’esclavage du péché ; fais-leur connaître le bonheur impérissable.
+    Dieu qui as relevé le monde par les abaissements de ton Fils, donne à tes fidèles une joie sainte : tu les as tirés de l’esclavage du péché ; fais-leur connaître le bonheur impérissable. {conclusion:christ}
 
 morning:
   hymn:
@@ -130,7 +130,7 @@ morning:
       – rends-nous attentifs à leur appel.
   oration:
   - |-
-    Dieu qui ne cesses de créer l’univers, tu as voulu associer l’homme à ton ouvrage ; regarde le travail que nous avons à faire : qu’il nous permette de gagner notre vie, qu’il soit utile à ceux dont nous avons la charge et serve à l’avènement de ton Royaume.
+    Dieu qui ne cesses de créer l’univers, tu as voulu associer l’homme à ton ouvrage ; regarde le travail que nous avons à faire : qu’il nous permette de gagner notre vie, qu’il soit utile à ceux dont nous avons la charge et serve à l’avènement de ton Royaume. {conclusion:christ}
 
 middleOfDay:
   psalmody:
@@ -151,7 +151,7 @@ middleOfDay:
     responsory: |-
       V/ Tu entends, Seigneur, le désir des pauvres,
       tu les rassures, tu les écoutes.
-    oration: Dieu qui as répandu ton Esprit Saint sur les Apôtres, envoie-nous ce même Esprit d’amour pour que nous témoignions de toi devant les hommes. Par Jésus, le Christ, notre Seigneur. Amen.
+    oration: Dieu qui as répandu ton Esprit Saint sur les Apôtres, envoie-nous ce même Esprit d’amour pour que nous témoignions de toi devant les hommes. {conclusion:christ}
   sexte:
     reading:
       biblicalReference: Dt 15, 7-8
@@ -159,7 +159,7 @@ middleOfDay:
     responsory: |-
       V/ Le Seigneur délivrera le pauvre qui l’appelle,
       le pauvre dont il sauve la vie.
-    oration: Dieu qui as révélé à l’Apôtre Pierre ta volonté de sauver tous les hommes, accorde-nous de déployer toutes nos énergies au service de ce dessein de ton amour. Par Jésus, le Christ, notre Seigneur. Amen.
+    oration: Dieu qui as révélé à l’Apôtre Pierre ta volonté de sauver tous les hommes, accorde-nous de déployer toutes nos énergies au service de ce dessein de ton amour. {conclusion:christ}
   none:
     reading:
       biblicalReference: Pr 22, 22-23
@@ -169,7 +169,7 @@ middleOfDay:
       V/ Le Seigneur jugera le monde avec justice,
       et les peuples selon sa vérité.
     oration: |-
-      Dieu qui as envoyé ton ange au centurion Corneille pour lui montrer le bon chemin, donne-nous de travailler au salut du monde : qu’avec l’humanité tout entière, en communion à ton Église, nous parvenions jusqu’à toi.
+      Dieu qui as envoyé ton ange au centurion Corneille pour lui montrer le bon chemin, donne-nous de travailler au salut du monde : qu’avec l’humanité tout entière, en communion à ton Église, nous parvenions jusqu’à toi. {conclusion:christ}
 vespers:
   hymn:
   - sans-fin-seigneur-dieu-notre-pere
@@ -248,21 +248,21 @@ mass:
         que du sang de taureaux et de boucs enlève les péchés.
         Aussi, en entrant dans le monde,
         le Christ dit :
-        %Tu n’as voulu ni sacrifice ni offrande,
-        mais tu m’as formé un corps.
-        Tu n’as pas agréé les holocaustes
-        ni les sacrifices pour le péché ;
-        alors, j’ai dit :
-        Me voici,
-        je suis venu, mon Dieu, pour faire ta volonté,
-        ainsi qu’il est écrit de moi dans le Livre%.
+        >%Tu n’as voulu ni sacrifice ni offrande,
+        >mais tu m’as formé un corps.
+        >Tu n’as pas agréé les holocaustes
+        >ni les sacrifices pour le péché ;
+        >alors, j’ai dit :
+        >Me voici,
+        >je suis venu, mon Dieu, pour faire ta volonté,
+        >ainsi qu’il est écrit de moi dans le Livre%.
         Le Christ commence donc par dire :
-        %Tu n’as pas voulu ni agréé
-        les sacrifices et les offrandes,
-        les holocaustes et les sacrifices pour le péché%,
+        >%Tu n’as pas voulu ni agréé
+        >les sacrifices et les offrandes,
+        >les holocaustes et les sacrifices pour le péché%,
         ceux que la Loi prescrit d’offrir.
         Puis il déclare :
-        %Me voici, je suis venu pour faire ta volonté%.
+        >%Me voici, je suis venu pour faire ta volonté%.
         Ainsi, il supprime le premier état de choses pour établir le second.
         Et c’est grâce à cette volonté que nous sommes sanctifiés,
         par l’offrande que Jésus Christ a faite de son corps,
@@ -371,16 +371,16 @@ mass:
         Restant au-dehors, ils le font appeler.
         Une foule était assise autour de lui ;
         et on lui dit :
-        « Voici que ta mère et tes frères sont là dehors :
-        ils te cherchent. »
+        >« Voici que ta mère et tes frères sont là dehors :
+        >ils te cherchent. »
         Mais il leur répond :
-        « Qui est ma mère ? qui sont mes frères ? »
+        >« Qui est ma mère ? qui sont mes frères ? »
         Et parcourant du regard
         ceux qui étaient assis en cercle autour de lui,
         il dit :
-        « Voici ma mère et mes frères.
-        Celui qui fait la volonté de Dieu,
-        celui-là est pour moi un frère, une sœur, une mère. »
+        >« Voici ma mère et mes frères.
+        >Celui qui fait la volonté de Dieu,
+        >celui-là est pour moi un frère, une sœur, une mère. »
   prefaceList:
   - common_preface_1
   - common_preface_2

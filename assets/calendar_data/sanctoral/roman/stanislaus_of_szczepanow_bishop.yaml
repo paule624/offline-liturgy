@@ -1,14 +1,14 @@
 celebration:
   title: Saint Stanislas
   subtitle: évêque et martyr
-  description: Stanislas (1030‑1079) devint évêque de Cracovie (Pologne) peu après le martyre de Thomas Becket (1071). Bientôt Grégoire VII accéderait à la Chaire de Pierre. Stanislas devait mener, lui aussi, le combat pour la liberté de l’Église, en excommuniant un prince autocrate et corrompu. Celui‑ci le fit assassiner.
+  description: Stanislas (1030‑1079) devint évêque de Cracovie (Pologne) en 1072. Bientôt Grégoire VII accéderait à la Chaire de Pierre. Stanislas devait mener, lui aussi, le combat pour la liberté de l’Église, en excommuniant un prince autocrate et corrompu. Celui‑ci le fit assassiner.
   commons:
   - martyr
   - pastors_bishop
   color: red
 
 oration:
-- Seigneur, c’est pour te rendre gloire que l’évêque saint Stanislas est tombé sous les coups de ses persécuteurs ; accorde-nous de rester jusqu’à la mort fermes dan la foi.
+- Seigneur, c’est pour te rendre gloire que l’évêque saint Stanislas est tombé sous les coups de ses persécuteurs ; accorde-nous de rester jusqu’à la mort fermes dan la foi. {conclusion:christ}
 
 readings:
   patristicReading:
@@ -121,33 +121,33 @@ mass:
         Dans toutes nos détresses, il nous réconforte.
       content: |-
         En ce temps-là, les yeux levés au ciel, Jésus priait ainsi :
-        « Père saint,
-        garde mes disciples unis dans ton nom,
-        le nom que tu m’as donné,
-        pour qu’ils soient un, comme nous-mêmes.
-        Quand j’étais avec eux,
-        je les gardais unis dans ton nom, le nom que tu m’as donné.
-        J’ai veillé sur eux, et aucun ne s’est perdu,
-        sauf celui qui s’en va à sa perte
-        de sorte que l’Écriture soit accomplie.
-        Et maintenant que je viens à toi,
-        je parle ainsi, dans le monde,
-        pour qu’ils aient en eux ma joie,
-        et qu’ils en soient comblés.
-        Moi, je leur ai donné ta parole,
-        et le monde les a pris en haine
-        parce qu’ils n’appartiennent pas au monde,
-        de même que moi je n’appartiens pas au monde.
-        Je ne prie pas pour que tu les retires du monde,
-        mais pour que tu les gardes du Mauvais.
-        Ils n’appartiennent pas au monde,
-        de même que moi, je n’appartiens pas au monde.
-        Sanctifie-les dans la vérité :
-        ta parole est vérité.
-        De même que tu m’as envoyé dans le monde,
-        moi aussi, je les ai envoyés dans le monde.
-        Et pour eux je me sanctifie moi-même,
-        afin qu’ils soient, eux aussi, sanctifiés dans la vérité. »
+        >« Père saint,
+        >garde mes disciples unis dans ton nom,
+        >le nom que tu m’as donné,
+        >pour qu’ils soient un, comme nous-mêmes.
+        >Quand j’étais avec eux,
+        >je les gardais unis dans ton nom, le nom que tu m’as donné.
+        >J’ai veillé sur eux, et aucun ne s’est perdu,
+        >sauf celui qui s’en va à sa perte
+        >de sorte que l’Écriture soit accomplie.
+        >Et maintenant que je viens à toi,
+        >je parle ainsi, dans le monde,
+        >pour qu’ils aient en eux ma joie,
+        >et qu’ils en soient comblés.
+        >Moi, je leur ai donné ta parole,
+        >et le monde les a pris en haine
+        >parce qu’ils n’appartiennent pas au monde,
+        >de même que moi je n’appartiens pas au monde.
+        >Je ne prie pas pour que tu les retires du monde,
+        >mais pour que tu les gardes du Mauvais.
+        >Ils n’appartiennent pas au monde,
+        >de même que moi, je n’appartiens pas au monde.
+        >Sanctifie-les dans la vérité :
+        >ta parole est vérité.
+        >De même que tu m’as envoyé dans le monde,
+        >moi aussi, je les ai envoyés dans le monde.
+        >Et pour eux je me sanctifie moi-même,
+        >afin qu’ils soient, eux aussi, sanctifiés dans la vérité. »
   offeringPrayer: null
   communionAntiphon: null
   prayerAfterCommunion: null

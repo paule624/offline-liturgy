@@ -5,14 +5,14 @@ celebration:
   commons:
     - pastors
     - pastors_doctors
-  color: red
+  color: white
 
 oration:
-  - Seigneur Dieu, pour sauvegarder la foi catholique, tu as soutenu le courage et la science du prêtre saint Pierre Canisius ; par son intercession, accorde à ceux qui cherchent la vérité d’avoir le bonheur de te trouver, toi, le seul Dieu, et donne au peuple des croyants de persévérer dans le témoignage qu’ils te rendent.
+  - Seigneur Dieu, pour sauvegarder la foi catholique, tu as soutenu le courage et la science du prêtre saint Pierre Canisius ; par son intercession, accorde à ceux qui cherchent la vérité d’avoir le bonheur de te trouver, toi, le seul Dieu, et donne au peuple des croyants de persévérer dans le témoignage qu’ils te rendent. {conclusion:christ}
 
 readings:
   patristicReading:
-    - title: ÉLOGE DE SAINT PIERRE CHANEL
+    - title: ÉLOGE DE SAINT PIERRE CANISIUS
       content: |-
         %Avant de partir pour l’Allemagne, dont il a mérité d’être appelé le second apôtre, saint Pierre Canisius, après avoir reçu la bénédiction apostolique, fit les plus hautes expériences spirituelles, qu’il a décrites dans ce texte : %
         Ton infinie bonté a voulu, Pontife éternel, que je confie avec empressement l’effet et la confirmation de cette bénédiction apostolique à tes Apôtres que l’on va visiter au Vatican et qui, sous ta conduite, accomplissent des merveilles. Là, j’ai ressenti une grande consolation, et la présence de ta grâce, qui m’était obtenue par de tels intercesseurs. Eux-mêmes, en effet, bénissaient et confirmaient la mission envoyée en Allemagne ; ils paraissaient promettre de m’accorder leur bienveillance comme à l’apôtre de l’Allemagne. Seigneur, tu sais à quel degré et combien de fois, en ce même jour, tu m’as confié l’Allemagne, dont j’ai continué ensuite à me préoccuper, pour laquelle je désire vivre et mourir.
@@ -138,33 +138,33 @@ mass:
       content: |-
         En ce temps-là,
         Jésus disait à ses disciples :
-        « Vous êtes le sel de la terre.
-        Mais si le sel devient fade,
-        comment lui rendre de la saveur ?
-        Il ne vaut plus rien :
-        on le jette dehors et il est piétiné par les gens.
-        Vous êtes la lumière du monde.
-        Une ville située sur une montagne
-        ne peut être cachée.
-        Et l’on n’allume pas une lampe
-        pour la mettre sous le boisseau ;
-        on la met sur le lampadaire,
-        et elle brille pour tous ceux qui sont dans la maison.
-        De même, que votre lumière brille devant les hommes :
-        alors, voyant ce que vous faites de bien,
-        ils rendront gloire à votre Père qui est aux cieux.
-        Ne pensez pas que je sois venu abolir la Loi ou les Prophètes :
-        je ne suis pas venu abolir, mais accomplir.
-        Amen, je vous le dis :
-        Avant que le ciel et la terre disparaissent,
-        pas un seul iota, pas un seul trait ne disparaîtra de la Loi
-        jusqu’à ce que tout se réalise.
-        Donc, celui qui rejettera
-        un seul de ces plus petits commandements,
-        et qui enseignera aux hommes à faire ainsi,
-        sera déclaré le plus petit dans le royaume des Cieux.
-        Mais celui qui les observera et les enseignera,
-        celui-là sera déclaré grand dans le royaume des Cieux. »
+        >« Vous êtes le sel de la terre.
+        >Mais si le sel devient fade,
+        >comment lui rendre de la saveur ?
+        >Il ne vaut plus rien :
+        >on le jette dehors et il est piétiné par les gens.
+        >Vous êtes la lumière du monde.
+        >Une ville située sur une montagne
+        >ne peut être cachée.
+        >Et l’on n’allume pas une lampe
+        >pour la mettre sous le boisseau ;
+        >on la met sur le lampadaire,
+        >et elle brille pour tous ceux qui sont dans la maison.
+        >De même, que votre lumière brille devant les hommes :
+        >alors, voyant ce que vous faites de bien,
+        >ils rendront gloire à votre Père qui est aux cieux.
+        >Ne pensez pas que je sois venu abolir la Loi ou les Prophètes :
+        >je ne suis pas venu abolir, mais accomplir.
+        >Amen, je vous le dis :
+        >Avant que le ciel et la terre disparaissent,
+        >pas un seul iota, pas un seul trait ne disparaîtra de la Loi
+        >jusqu’à ce que tout se réalise.
+        >Donc, celui qui rejettera
+        >un seul de ces plus petits commandements,
+        >et qui enseignera aux hommes à faire ainsi,
+        >sera déclaré le plus petit dans le royaume des Cieux.
+        >Mais celui qui les observera et les enseignera,
+        >celui-là sera déclaré grand dans le royaume des Cieux. »
   offeringPrayer:
   - |-
     Sanctifie, Seigneur, les offrandes qui te sont destinées ;

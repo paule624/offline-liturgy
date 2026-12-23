@@ -4,8 +4,8 @@ celebration:
   color: white
 
 oration:
-  - Accorde à tes serviteurs, Dieu très bon, de posséder la santé de l’âme et du corps, et par la glorieuse intercession de la sainte Vierge Marie, d’être libérés des tristesses de ce monde, et de goûter les joies de l’éternité.
-  - Seigneur Jésus, toi qui as choisi pour père la bienheureuse Vierge Marie, permets qu’assurés de sa protection nous puissions l’honorer d’un cœur joyeux.
+  - Accorde à tes serviteurs, Dieu très bon, de posséder la santé de l’âme et du corps, et par la glorieuse intercession de la sainte Vierge Marie, d’être libérés des tristesses de ce monde, et de goûter les joies de l’éternité. {conclusion:christ}
+  - Seigneur Jésus, toi qui as choisi pour mère la bienheureuse Vierge Marie, permets qu’assurés de sa protection nous puissions l’honorer d’un cœur joyeux. {conclusion:son}
 
 firstVespers:
   hymn:
@@ -265,7 +265,7 @@ middleOfDay:
     antiphon: Unanimes, les Apôtres persévéraient dans la prière, avec Marie, la Mère de Jésus.
     reading:
       biblicalReference: So 3, 14.15b
-      content: Pousse des cris de joie, fille de Sion ! Éclate en ovations, Israël ! Réjouis-toi, tressaille d’allégresse, fille de Jérusalem ! le roi d’Israel, le Seigneur, est en toi.
+      content: Pousse des cris de joie, fille de Sion ! Éclate en ovations, Israël ! Réjouis-toi, tressaille d’allégresse, fille de Jérusalem ! le roi d’Israël, le Seigneur, est en toi.
     responsory: |-
       V/ Vierge Mère de Dieu, glorieuse Reine du monde,
       intercède pour nous auprès du Seigneur.
@@ -940,7 +940,7 @@ mass:
             la palme du martyre.
       - partType: GOSPEL
         partContents:
-          - biblicalRef: "Mt 1, 1-16.18-23 (lecture brève : Mt 1, 18-23)"
+          - biblicalRef: Mt 1, 1-16.18-23
             headline: |-
               « L’enfant qui est engendré en elle vient de l’Esprit Saint »
             acclamationAntiphon: |-
@@ -994,6 +994,36 @@ mass:
               Jacob engendra Joseph, l’époux de Marie,
               de laquelle fut engendré Jésus,
               >que l’on appelle Christ.
+              Voici comment fut engendré Jésus Christ :
+              Marie, sa mère,
+              >avait été accordée en mariage à Joseph ;
+              avant qu’ils aient habité ensemble,
+              >elle fut enceinte
+              >par l’action de l’Esprit Saint.
+              Joseph, son époux,
+              >qui était un homme juste,
+              et ne voulait pas la dénoncer publiquement,
+              >décida de la renvoyer en secret.
+              Comme il avait formé ce projet,
+              voici que l’ange du Seigneur
+              lui apparut en songe et lui dit :
+              >« Joseph, fils de David,
+              >ne crains pas de prendre chez toi Marie, ton épouse,
+              >puisque l’enfant qui est engendré en elle
+              >vient de l’Esprit Saint ;
+              >elle enfantera un fils,
+              >et tu lui donneras le nom de Jésus
+              >(c’est-à-dire : Le-Seigneur-sauve),
+              >car c’est lui qui sauvera son peuple de ses péchés. »
+              Tout cela est arrivé
+              pour que soit accomplie
+              la parole du Seigneur prononcée par le prophète :
+              >Voici que la Vierge concevra,
+              >et elle enfantera un fils ;
+              >on lui donnera le nom d’Emmanuel
+              >qui se traduit : « Dieu-avec-nous ».
+            shortBiblicalRef: Mt 1,18-23
+            shortContent: |-
               Voici comment fut engendré Jésus Christ :
               Marie, sa mère,
               >avait été accordée en mariage à Joseph ;

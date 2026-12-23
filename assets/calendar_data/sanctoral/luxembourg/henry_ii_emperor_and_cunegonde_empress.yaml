@@ -7,7 +7,7 @@ celebration:
     - saints-female_married
 
 oration:
-  - Seigneur Dieu, tu as comblé de ta grâce saint Henri et son épouse sainte Cunégonde, pour qu’ils remplissent avec sagesse leur mission terrestre, et tu les as élevés à la gloire du ciel ; accorde-nous de vivre comme eux dans la foi, l’espérance et la charité, en faisant grandir ton royaume sur terre, pour obtenir un jour la récompense éternelle.
+  - Seigneur Dieu, tu as comblé de ta grâce saint Henri et son épouse sainte Cunégonde, pour qu’ils remplissent avec sagesse leur mission terrestre, et tu les as élevés à la gloire du ciel ; accorde-nous de vivre comme eux dans la foi, l’espérance et la charité, en faisant grandir ton royaume sur terre, pour obtenir un jour la récompense éternelle. {conclusion:christ}
 
 mass:
 - massType: DAY_MASS
@@ -32,21 +32,21 @@ mass:
       headline: |-
         « Homme, on t’a fait connaître ce qui est bien, ce que le Seigneur réclame de toi »
       content: |-
-        « Comment dois-je me présenter devant le Seigneur ?
-        demande le peuple.
-        Comment m’incliner devant le Très-Haut ?
-        Dois-je me présenter avec de jeunes taureaux :
-        pour les offrir en holocaustes ?
-        Prendra-t-il plaisir à recevoir des milliers de béliers,
-        à voir des flots d’huile répandus sur l’autel ?
-        Donnerai-je mon fils aîné pour prix de ma révolte,
-        le fruit de mes entrailles pour mon propre péché ?
-        – Homme, répond le prophète,
-        on t’a fait connaître ce qui est bien,
-        ce que le Seigneur réclame de toi :
-        rien d’autre que respecter le droit,
-        aimer la fidélité,
-        et t’appliquer à marcher avec ton Dieu. »
+        >« Comment dois-je me présenter devant le Seigneur ?
+        >demande le peuple.
+        >Comment m’incliner devant le Très-Haut ?
+        >Dois-je me présenter avec de jeunes taureaux :
+        >pour les offrir en holocaustes ?
+        >Prendra-t-il plaisir à recevoir des milliers de béliers,
+        >à voir des flots d’huile répandus sur l’autel ?
+        >Donnerai-je mon fils aîné pour prix de ma révolte,
+        >le fruit de mes entrailles pour mon propre péché ?
+        >– Homme, répond le prophète,
+        >on t’a fait connaître ce qui est bien,
+        >ce que le Seigneur réclame de toi :
+        >rien d’autre que respecter le droit,
+        >aimer la fidélité,
+        >et t’appliquer à marcher avec ton Dieu. »
   - partType: PSALM
     partContents:
     - biblicalRef: Ps 1, 1-2, 3, 4.6

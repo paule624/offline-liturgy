@@ -69,7 +69,7 @@ readings:
       Garde-nous, Seigneur,
       dans l’unité de l’Esprit, par le lien de la paix.
   oration:
-  - Dieu éternel et tout-puissant, toi que nous pouvons déjà appeler notre Père, fais grandir en nos cœurs l’esprit filial, afin que nous soyons capables d’entrer un jour dans l’héritage qui nous est promis.
+  - Dieu éternel et tout-puissant, toi que nous pouvons déjà appeler notre Père, fais grandir en nos cœurs l’esprit filial, afin que nous soyons capables d’entrer un jour dans l’héritage qui nous est promis. {conclusion:christ}
 
 morning:
   hymn:
@@ -124,7 +124,7 @@ morning:
       Tu donnes ton Royaume aux persécutés.
   oration:
   - |-
-    Tu demandes à l’humanité, Dieu créateur, de se perfectionner de jour en jour et d’achever par son travail l’œuvre immense de la création ; aide-nous à faire que tous les hommes aient des conditions de travail qui respectent leur dignité : qu’en s’efforçant d’améliorer leur propre sort, ils agissent avec un esprit de solidarité et de service.
+    Tu demandes à l’humanité, Dieu créateur, de se perfectionner de jour en jour et d’achever par son travail l’œuvre immense de la création ; aide-nous à faire que tous les hommes aient des conditions de travail qui respectent leur dignité : qu’en s’efforçant d’améliorer leur propre sort, ils agissent avec un esprit de solidarité et de service. {conclusion:christ}
 
 middleOfDay:
   psalmody:
@@ -146,7 +146,7 @@ middleOfDay:
     responsory: |-
       V/ Heureux le peuple dont le Seigneur est le Dieu,
       heureuse la nation qu’il s’est choisie comme domaine.
-    oration: Père très bon, toi qui as confié la terre aux hommes pour qu’ils la gardent et la travaillent, pour qu’ils puissent progresser en s’entraidant, donne-nous de mener nos travaux avec un esprit filial envers toi et un esprit fraternel envers tous. Par Jésus, le Christ, notre Seigneur. Amen.
+    oration: Père très bon, toi qui as confié la terre aux hommes pour qu’ils la gardent et la travaillent, pour qu’ils puissent progresser en s’entraidant, donne-nous de mener nos travaux avec un esprit filial envers toi et un esprit fraternel envers tous. {conclusion:christ}
   sexte:
     reading:
       biblicalReference: Sg 15, 1.3
@@ -154,7 +154,7 @@ middleOfDay:
     responsory: |-
       V/ Tu es Dieu de tendresse et de pitié,
       lent à la colère, plein d’amour et de vérité.
-    oration: Maître de la vigne et de la moisson, toi qui répartis les tâches et donnes le vrai salaire, aide-nous à porter le poids du jour sans murmurer contre ta volonté. Par Jésus, le Christ, notre Seigneur. Amen
+    oration: Maître de la vigne et de la moisson, toi qui répartis les tâches et donnes le vrai salaire, aide-nous à porter le poids du jour sans murmurer contre ta volonté. {conclusion:christ}
   none:
     reading:
       biblicalReference: Ba 4, 21b-22
@@ -163,7 +163,7 @@ middleOfDay:
     responsory: |-
       V/ Rappelle-toi, Seigneur, ta tendresse,
       ton amour qui est de toujours.
-    oration: Tu nous invites, Seigneur, à nous réunir près de toi comme les Apôtres qui montaient au Temple à la neuvième heure. Que notre prière faite au nom de Jésus appelle ton salut sur tous ceux qui invoquent son nom. Lui qui vit et règne pour les siècles des siècles.
+    oration: Tu nous invites, Seigneur, à nous réunir près de toi comme les Apôtres qui montaient au Temple à la neuvième heure. Que notre prière faite au nom de Jésus appelle ton salut sur tous ceux qui invoquent son nom. {conclusion:son-mentioned}
 vespers:
   hymn:
   - frappe-a-ma-porte
@@ -205,7 +205,7 @@ vespers:
       Pardonne aux défunts toutes leurs fautes,
       — qu’ils vivent parmi les saints du ciel.
   oration:
-  - Reste avec nous, Seigneur, car il se fait tard et déjà le jour baisse. Illumine nos cœurs sur la route pour qu’ils te découvrent dans les Écritures et dans le pain partagé. Toi qui règnes.
+  - Reste avec nous, Seigneur, car il se fait tard et déjà le jour baisse. Illumine nos cœurs sur la route pour qu’ils te découvrent dans les Écritures et dans le pain partagé. {conclusion:son}
 mass:
 - massType: DAY_MASS
   readingParts:
@@ -219,40 +219,40 @@ mass:
       content: |-
         Frères,
         sur la puissance de la foi,
-         que dire encore ?
+        >que dire encore ?
         Le temps me manquerait pour rappeler l’histoire
-        de Gédéon, Baraq, Samson, Jephté,
-        David, Samuel et les prophètes.
-         Par leur foi,
-        ils ont conquis des royaumes,
-        pratiqué la justice,
-        obtenu la réalisation de certaines promesses.
+        >de Gédéon, Baraq, Samson, Jephté,
+        >David, Samuel et les prophètes.
+        Par leur foi,
+        >ils ont conquis des royaumes,
+        >pratiqué la justice,
+        >obtenu la réalisation de certaines promesses.
         Ils ont fermé la gueule des lions,
-         éteint la flamme des brasiers,
-        échappé au tranchant de l’épée,
-        retrouvé leurs forces après la maladie,
-        montré du courage à la guerre,
-        mis en fuite des armées étrangères.
-         Des femmes dont les enfants étaient morts
-        les ont retrouvés ressuscités.
+        >éteint la flamme des brasiers,
+        >échappé au tranchant de l’épée,
+        >retrouvé leurs forces après la maladie,
+        >montré du courage à la guerre,
+        >mis en fuite des armées étrangères.
+        Des femmes dont les enfants étaient morts
+        >les ont retrouvés ressuscités.
         Mais certains autres ont été torturés
-        et n’ont pas accepté la libération qui leur était proposée,
-        car ils voulaient obtenir une meilleure résurrection.
-         D’autres ont subi l’épreuve des moqueries et des coups de fouet,
-        des chaînes et de la prison.
-         Ils furent lapidés, sciés en deux,
-        massacrés à coups d’épée.
+        >et n’ont pas accepté la libération qui leur était proposée,
+        >car ils voulaient obtenir une meilleure résurrection.
+        D’autres ont subi l’épreuve des moqueries et des coups de fouet,
+        >des chaînes et de la prison.
+        Ils furent lapidés, sciés en deux,
+        >massacrés à coups d’épée.
         Ils allèrent çà et là,
-        vêtus de peaux de moutons ou de toisons de chèvres,
-        manquant de tout, harcelés et maltraités
-         – mais en fait, c’est le monde qui n’était pas digne d’eux !
+        >vêtus de peaux de moutons ou de toisons de chèvres,
+        >manquant de tout, harcelés et maltraités
+        >– mais en fait, c’est le monde qui n’était pas digne d’eux !
         Ils menaient une vie errante dans les déserts et les montagnes,
-        dans les grottes et les cavernes de la terre.
-         Et, bien que, par leur foi,
-        ils aient tous reçu le témoignage de Dieu,
-        ils n’ont pas obtenu la réalisation de la promesse.
-         En effet, pour nous Dieu avait prévu mieux encore,
-        et il ne voulait pas les mener sans nous à la perfection.
+        >dans les grottes et les cavernes de la terre.
+        Et, bien que, par leur foi,
+        >ils aient tous reçu le témoignage de Dieu,
+        >ils n’ont pas obtenu la réalisation de la promesse.
+        En effet, pour nous Dieu avait prévu mieux encore,
+        >et il ne voulait pas les mener sans nous à la perfection.
     - biblicalRef: 2S 15, 13-14.30 ; 16, 5-13a
       cycle:
       - '2'
@@ -260,57 +260,57 @@ mass:
         « Fuyons devant Absalom. Laissez Shiméï me maudire, si le Seigneur le lui a ordonné »
       content: |-
         En ces jours-là,
-         un messager vint annoncer à David :
-        « Le cœur des hommes d’Israël
-        a pris parti pour Absalom. »
-         Alors David dit à tous ses serviteurs,
-        qui étaient avec lui à Jérusalem :
-        « Debout, fuyons !
-        Autrement nous n’échapperons pas à Absalom.
-        Vite, partez !
-        Sans quoi, il nous gagnera de vitesse,
-        il nous précipitera dans le malheur
-        et passera la ville au fil de l’épée. »
+        un messager vint annoncer à David :
+        >« Le cœur des hommes d’Israël
+        >a pris parti pour Absalom. »
+        Alors David dit à tous ses serviteurs,
+        >qui étaient avec lui à Jérusalem :
+        >« Debout, fuyons !
+        >Autrement nous n’échapperons pas à Absalom.
+        >Vite, partez !
+        >Sans quoi, il nous gagnera de vitesse,
+        >il nous précipitera dans le malheur
+        >et passera la ville au fil de l’épée. »
 
         David montait par la montée des Oliviers ;
-        il montait en pleurant,
-        la tête voilée ; il marchait pieds nus.
+        >il montait en pleurant,
+        >la tête voilée ; il marchait pieds nus.
         Tous ceux qui l’accompagnaient avaient la tête voilée ;
-        et ils montaient en pleurant.
-         Comme le roi David atteignait Bahourim,
-        il en sortit un homme du même clan que la maison de Saül.
+        >et ils montaient en pleurant.
+        Comme le roi David atteignait Bahourim,
+        >il en sortit un homme du même clan que la maison de Saül.
         Il s’appelait Shiméï, fils de Guéra.
         Tout en sortant, il proférait des malédictions.
-         Il lançait des pierres à David
-        et à tous les serviteurs du roi,
-        tandis que la foule et les guerriers
-        entouraient le roi à droite et à gauche.
-         Shiméï maudissait le roi en lui criant :
-        « Va-t’en, va-t’en, homme de sang, vaurien !
-         Le Seigneur a fait retomber sur toi
-        tout le sang de la maison de Saül
-        dont tu as usurpé la royauté ;
-        c’est pourquoi le Seigneur a remis la royauté
-        entre les mains de ton fils Absalom.
-        Et te voilà dans le malheur,
-        car tu es un homme de sang. »
-         Abishaï, fils de Cerouya, dit au roi :
-        « Comment ce chien crevé
-        peut-il maudire mon seigneur le roi ?
-        Laisse-moi passer, que je lui tranche la tête. »
-         Mais le roi répondit :
-        « Que me voulez-vous, fils de Cerouya ?
-        S’il maudit, c’est peut-être parce que le Seigneur
-        lui a ordonné de maudire David.
-        Alors, qui donc pourrait le lui reprocher ? »
-         David dit à Abishaï et à tous ses serviteurs :
-        « Même celui qui est mon propre fils
-        s’attaque à ma vie :
-        à plus forte raison ce descendant de Benjamin !
-        Laissez-le maudire, si le Seigneur le lui a ordonné.
-         Peut-être que le Seigneur considérera ma misère
-        et me rendra le bonheur
-        au lieu de sa malédiction d’aujourd’hui. »
+        Il lançait des pierres à David
+        >et à tous les serviteurs du roi,
+        >tandis que la foule et les guerriers
+        >entouraient le roi à droite et à gauche.
+        Shiméï maudissait le roi en lui criant :
+        >« Va-t’en, va-t’en, homme de sang, vaurien !
+        >Le Seigneur a fait retomber sur toi
+        >tout le sang de la maison de Saül
+        >dont tu as usurpé la royauté ;
+        >c’est pourquoi le Seigneur a remis la royauté
+        >entre les mains de ton fils Absalom.
+        >Et te voilà dans le malheur,
+        >car tu es un homme de sang. »
+        Abishaï, fils de Cerouya, dit au roi :
+        >« Comment ce chien crevé
+        >peut-il maudire mon seigneur le roi ?
+        >Laisse-moi passer, que je lui tranche la tête. »
+        Mais le roi répondit :
+        >« Que me voulez-vous, fils de Cerouya ?
+        >S’il maudit, c’est peut-être parce que le Seigneur
+        >lui a ordonné de maudire David.
+        >Alors, qui donc pourrait le lui reprocher ? »
+        David dit à Abishaï et à tous ses serviteurs :
+        >« Même celui qui est mon propre fils
+        >s’attaque à ma vie :
+        >à plus forte raison ce descendant de Benjamin !
+        >Laissez-le maudire, si le Seigneur le lui a ordonné.
+        >Peut-être que le Seigneur considérera ma misère
+        >et me rendra le bonheur
+        >au lieu de sa malédiction d’aujourd’hui. »
 
         David et ses hommes continuèrent leur chemin.
   - partType: PSALM
@@ -382,69 +382,69 @@ mass:
       content: |-
         En ce temps-là,
         Jésus et ses disciples
-         arrivèrent sur l’autre rive,
-        de l’autre côté de la mer de Galilée,
-        dans le pays des Géraséniens.
-         Comme Jésus sortait de la barque,
-        aussitôt un homme possédé d’un esprit impur
-        s’avança depuis les tombes à sa rencontre ;
-         il habitait dans les tombeaux
-        et personne ne pouvait plus l’attacher,
-        même avec une chaîne ;
-         en effet on l’avait souvent attaché
-        avec des fers aux pieds et des chaînes,
-        mais il avait rompu les chaînes, brisé les fers,
-        et personne ne pouvait le maîtriser.
-         Sans arrêt, nuit et jour,
-        il était parmi les tombeaux et sur les collines,
-        à crier, et à se blesser avec des pierres.
-         Voyant Jésus de loin,
-        il accourut, se prosterna devant lui
-         et cria d’une voix forte :
-        « Que me veux-tu, Jésus, Fils du Dieu Très-Haut ?
-        Je t’adjure par Dieu,
-        ne me tourmente pas ! »
-         Jésus lui disait en effet :
-        « Esprit impur, sors de cet homme ! »
-         Et il lui demandait :
-        « Quel est ton nom ? »
+        >arrivèrent sur l’autre rive,
+        >de l’autre côté de la mer de Galilée,
+        >dans le pays des Géraséniens.
+        Comme Jésus sortait de la barque,
+        >aussitôt un homme possédé d’un esprit impur
+        >s’avança depuis les tombes à sa rencontre ;
+        >il habitait dans les tombeaux
+        >et personne ne pouvait plus l’attacher,
+        >même avec une chaîne ;
+        >en effet on l’avait souvent attaché
+        >avec des fers aux pieds et des chaînes,
+        >mais il avait rompu les chaînes, brisé les fers,
+        >et personne ne pouvait le maîtriser.
+        Sans arrêt, nuit et jour,
+        >il était parmi les tombeaux et sur les collines,
+        >à crier, et à se blesser avec des pierres.
+        Voyant Jésus de loin,
+        >il accourut, se prosterna devant lui
+        >et cria d’une voix forte :
+        >« Que me veux-tu, Jésus, Fils du Dieu Très-Haut ?
+        >Je t’adjure par Dieu,
+        >ne me tourmente pas ! »
+        Jésus lui disait en effet :
+        >« Esprit impur, sors de cet homme ! »
+        Et il lui demandait :
+        >« Quel est ton nom ? »
         L’homme lui dit :
-        « Mon nom est Légion,
-        car nous sommes beaucoup. »
-         Et ils suppliaient Jésus avec insistance
-        de ne pas les chasser en dehors du pays.
-         Or, il y avait là, du côté de la colline, un grand troupeau de porcs
-        qui cherchait sa nourriture.
-         Alors, les esprits impurs supplièrent Jésus :
-        « Envoie-nous vers ces porcs,
-        et nous entrerons en eux. »
-         Il le leur permit.
+        >« Mon nom est Légion,
+        >car nous sommes beaucoup. »
+        Et ils suppliaient Jésus avec insistance
+        >de ne pas les chasser en dehors du pays.
+        Or, il y avait là, du côté de la colline, un grand troupeau de porcs
+        >qui cherchait sa nourriture.
+        Alors, les esprits impurs supplièrent Jésus :
+        >« Envoie-nous vers ces porcs,
+        >et nous entrerons en eux. »
+        Il le leur permit.
         Ils sortirent alors de l’homme et entrèrent dans les porcs.
         Du haut de la falaise, le troupeau se précipita dans la mer :
-        il y avait environ deux mille porcs,
-        et ils se noyaient dans la mer.
-         Ceux qui les gardaient prirent la fuite,
-        ils annoncèrent la nouvelle dans la ville et dans la campagne,
-        et les gens vinrent voir ce qui s’était passé.
-         Ils arrivent auprès de Jésus, ils voient le possédé
-        assis, habillé, et revenu à la raison,
-        lui qui avait eu la légion de démons,
-        et ils furent saisis de crainte.
-         Ceux qui avaient vu tout cela leur racontèrent l’histoire du possédé
-        et ce qui était arrivé aux porcs.
-         Alors ils se mirent à supplier Jésus
-        de quitter leur territoire.
-         Comme Jésus remontait dans la barque,
-        le possédé le suppliait de pouvoir être avec lui.
-         Il n’y consentit pas,
-        mais il lui dit :
-        « Rentre à la maison, auprès des tiens,
-        annonce-leur tout ce que le Seigneur
-        a fait pour toi dans sa miséricorde. »
-         Alors l’homme s’en alla,
-        il se mit à proclamer dans la région de la Décapole
-        ce que Jésus avait fait pour lui,
-        et tout le monde était dans l’admiration.
+        >il y avait environ deux mille porcs,
+        >et ils se noyaient dans la mer.
+        Ceux qui les gardaient prirent la fuite,
+        >ils annoncèrent la nouvelle dans la ville et dans la campagne,
+        >et les gens vinrent voir ce qui s’était passé.
+        Ils arrivent auprès de Jésus, ils voient le possédé
+        >assis, habillé, et revenu à la raison,
+        >lui qui avait eu la légion de démons,
+        >et ils furent saisis de crainte.
+        Ceux qui avaient vu tout cela leur racontèrent l’histoire du possédé
+        >et ce qui était arrivé aux porcs.
+        Alors ils se mirent à supplier Jésus
+        >de quitter leur territoire.
+        Comme Jésus remontait dans la barque,
+        >le possédé le suppliait de pouvoir être avec lui.
+        Il n’y consentit pas,
+        >mais il lui dit :
+        >« Rentre à la maison, auprès des tiens,
+        >annonce-leur tout ce que le Seigneur
+        >a fait pour toi dans sa miséricorde. »
+        Alors l’homme s’en alla,
+        >il se mit à proclamer dans la région de la Décapole
+        >ce que Jésus avait fait pour lui,
+        >et tout le monde était dans l’admiration.
   prefaceList:
   - common_preface_1
   - common_preface_2

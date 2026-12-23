@@ -7,7 +7,7 @@ invitatory:
   - Réjouissez-vous dans le Seigneur, réjouissez-vous, car il est proche.
 
 oration:
-- Apprête nos cœurs, Dieu très bon, par la puissance de ta grâce, pour qu’au jour où ton Fils viendra, il nous juge dignes de prendre place à sa table et de recevoir, de sa main, le pain du ciel. Lui qui vit et règne pour les siècles des siècles.
+- Apprête nos cœurs, Dieu très bon, par la puissance de ta grâce, pour qu’au jour où ton Fils viendra, il nous juge dignes de prendre place à sa table et de recevoir, de sa main, le pain du ciel. {conclusion:son-mentioned}
 
 readings:
   psalmody:
@@ -211,26 +211,26 @@ mass:
       content: |-
         En ce jour-là,
         le Seigneur de l’univers
-         préparera pour tous les peuples, sur sa montagne,
-        un festin de viandes grasses et de vins capiteux,
-         un festin de viandes succulentes et de vins décantés.
+        >préparera pour tous les peuples, sur sa montagne,
+        >un festin de viandes grasses et de vins capiteux,
+        >un festin de viandes succulentes et de vins décantés.
         Sur cette montagne, il fera disparaître
-         le voile de deuil qui enveloppe tous les peuples
-         et le linceul qui couvre toutes les nations.
+        >le voile de deuil qui enveloppe tous les peuples
+        >et le linceul qui couvre toutes les nations.
         Il fera disparaître la mort pour toujours.
-         Le Seigneur Dieu essuiera les larmes sur tous les visages,
-        et par toute la terre il effacera l’humiliation de son peuple.
-         Le Seigneur a parlé.
+        Le Seigneur Dieu essuiera les larmes sur tous les visages,
+        >et par toute la terre il effacera l’humiliation de son peuple.
+        Le Seigneur a parlé.
 
         Et ce jour-là, on dira :
-         « Voici notre Dieu,
-         en lui nous espérions, et il nous a sauvés ;
-         c’est lui le Seigneur,
-         en lui nous espérions ;
-         exultons, réjouissons-nous :
-         il nous a sauvés ! »
+        >« Voici notre Dieu,
+        >en lui nous espérions, et il nous a sauvés ;
+        >c’est lui le Seigneur,
+        >en lui nous espérions ;
+        >exultons, réjouissons-nous :
+        >il nous a sauvés ! »
         Car la main du Seigneur
-         reposera sur cette montagne.
+        >reposera sur cette montagne.
   - partType: PSALM
     partContents:
     - biblicalRef: Ps 22 (23), 1-2ab, 2cd-3, 4, 5, 6
@@ -276,36 +276,36 @@ mass:
       content: |-
         En ce temps-là,
         Jésus arriva près de la mer de Galilée.
-         Il gravit la montagne et là, il s’assit.
+        Il gravit la montagne et là, il s’assit.
         De grandes foules s’approchèrent de lui,
-         avec des boiteux, des aveugles, des estropiés, des muets,
-         et beaucoup d’autres encore ;
+        >avec des boiteux, des aveugles, des estropiés, des muets,
+        >et beaucoup d’autres encore ;
         on les déposa à ses pieds et il les guérit.
         Alors la foule était dans l’admiration
-         en voyant des muets qui parlaient, des estropiés rétablis,
-         des boiteux qui marchaient, des aveugles qui voyaient ;
+        >en voyant des muets qui parlaient, des estropiés rétablis,
+        >des boiteux qui marchaient, des aveugles qui voyaient ;
         et ils rendirent gloire au Dieu d’Israël.
         Jésus appela ses disciples et leur dit :
-         « Je suis saisi de compassion pour cette foule,
-         car depuis trois jours déjà ils restent auprès de moi,
-         et n’ont rien à manger.
-         Je ne veux pas les renvoyer à jeun,
-         ils pourraient défaillir en chemin. »
+        >« Je suis saisi de compassion pour cette foule,
+        >car depuis trois jours déjà ils restent auprès de moi,
+        >et n’ont rien à manger.
+        >Je ne veux pas les renvoyer à jeun,
+        >ils pourraient défaillir en chemin. »
         Les disciples lui disent :
-         « Où trouverons-nous dans un désert assez de pain
-         pour rassasier une telle foule ? »
+        >« Où trouverons-nous dans un désert assez de pain
+        >pour rassasier une telle foule ? »
         Jésus leur demanda :
-         « Combien de pains avez-vous ? »
+        >« Combien de pains avez-vous ? »
         Ils dirent :
-         « Sept, et quelques petits poissons. »
+        >« Sept, et quelques petits poissons. »
         Alors il ordonna à la foule de s’asseoir par terre.
         Il prit les sept pains et les poissons ;
-         rendant grâce,
-         il les rompit,
+        >rendant grâce,
+        >il les rompit,
         et il les donnait aux disciples, et les disciples aux foules.
         Tous mangèrent et furent rassasiés.
         On ramassa les morceaux qui restaient :
-         cela faisait sept corbeilles pleines.
+        >cela faisait sept corbeilles pleines.
   offeringPrayer:
   - |-
     Nous t’en prions, Seigneur, +

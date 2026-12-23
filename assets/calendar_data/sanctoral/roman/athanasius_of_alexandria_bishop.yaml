@@ -9,7 +9,7 @@ celebration:
   color: white
 
 oration:
-  - Dieu éternel et tout-puissant, tu as choisi l’évêque Athanase pour défendre la foi en la divinité de ton Fils ; accorde-nous, grâce à son enseignement et sous sa protection, de te connaître toujours mieux pour t’aimer davantage et te servir avec zèle.
+  - Dieu éternel et tout-puissant, tu as choisi l’évêque Athanase pour défendre la foi en la divinité de ton Fils ; accorde-nous, grâce à son enseignement et sous sa protection, de te connaître toujours mieux pour t’aimer davantage et te servir avec zèle. {conclusion:christ}
 
 readings:
   patristicReading:
@@ -114,18 +114,18 @@ mass:
       content: |-
         En ce temps-là,
         Jésus disait à ses disciples :
-        « Vous serez détestés de tous à cause de mon nom ;
-        mais celui qui aura persévéré jusqu’à la fin,
-        celui-là sera sauvé.
-        Quand on vous persécutera dans une ville,
-        fuyez dans une autre.
-        Amen, je vous le dis :
-        vous n’aurez pas fini de passer dans toutes les villes d’Israël
-        quand le Fils de l’homme viendra.
-        Le disciple n’est pas au-dessus de son maître,
-        ni le serviteur au-dessus de son seigneur.
-        Il suffit que le disciple soit comme son maître,
-        et le serviteur, comme son seigneur. »
+        >« Vous serez détestés de tous à cause de mon nom ;
+        >mais celui qui aura persévéré jusqu’à la fin,
+        >celui-là sera sauvé.
+        >Quand on vous persécutera dans une ville,
+        >fuyez dans une autre.
+        >Amen, je vous le dis :
+        >vous n’aurez pas fini de passer dans toutes les villes d’Israël
+        >quand le Fils de l’homme viendra.
+        >Le disciple n’est pas au-dessus de son maître,
+        >ni le serviteur au-dessus de son seigneur.
+        >Il suffit que le disciple soit comme son maître,
+        >et le serviteur, comme son seigneur. »
         
   offeringPrayer:
   - |-

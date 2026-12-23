@@ -68,7 +68,7 @@ readings:
       ressuscité par l’Esprit,
       il est à la droite de Dieu.
   oration:
-  - Dieu qui montres aux égarés la lumière de ta vérité pour qu’ils puissent reprendre le bon chemin, donne à tous ceux qui se déclarent chrétiens de rejeter ce qui est indigne de ce nom, et de rechercher ce qui lui fait honneur.
+  - Dieu qui montres aux égarés la lumière de ta vérité pour qu’ils puissent reprendre le bon chemin, donne à tous ceux qui se déclarent chrétiens de rejeter ce qui est indigne de ce nom, et de rechercher ce qui lui fait honneur. {conclusion:christ}
 
 morning:
   hymn:
@@ -118,7 +118,7 @@ morning:
       Béni sois-tu, Pain de la vie :
       – rends-nous forts pour accomplir l’œuvre du Père.
   oration:
-  - Seigneur, répands ta lumière dans nos esprits, pour que nous soyons toujours fidèles à te servir, puisque c’est toi qui nous as créés dans ta sagesse et qui nous diriges avec amour.
+  - Seigneur, répands ta lumière dans nos esprits, pour que nous soyons toujours fidèles à te servir, puisque c’est toi qui nous as créés dans ta sagesse et qui nous diriges avec amour. {conclusion:christ}
 
 middleOfDay:
   psalmody:
@@ -140,7 +140,7 @@ middleOfDay:
     responsory: |-
       V/ Seigneur, tu seras la joie de tous ceux qui te cherchent,
       toujours ils rediront : Dieu est grand !
-    oration: Père, fidèle en tes promesses, qui as envoyé le Saint-Esprit pour rassembler les hommes divisés par le péché, fais de nous les artisans de ta paix. Par Jésus, le Christ, notre Seigneur. Amen.
+    oration: Père, fidèle en tes promesses, qui as envoyé le Saint-Esprit pour rassembler les hommes divisés par le péché, fais de nous les artisans de ta paix. {conclusion:christ}
   sexte:
     reading:
       biblicalReference: 1Co 13, 8-9.13
@@ -148,7 +148,7 @@ middleOfDay:
     responsory: |-
       V/ Que ton amour, Seigneur, soit sur nous,
       comme notre espoir est en toi.
-    oration: Père, au milieu du jour tu nous donnes un temps de repos pour refaire nos corps et nos esprits, accorde-nous de le recevoir dans la reconnaissance et d’en tirer profit pour ton service et celui de nos frères. Par Jésus, le Christ, notre Seigneur. Amen.
+    oration: Père, au milieu du jour tu nous donnes un temps de repos pour refaire nos corps et nos esprits, accorde-nous de le recevoir dans la reconnaissance et d’en tirer profit pour ton service et celui de nos frères. {conclusion:christ}
   none:
     reading:
       biblicalReference: Col 3, 14-15
@@ -156,7 +156,7 @@ middleOfDay:
     responsory: |-
       V/ Les doux posséderont la terre,
       ils jouiront d’une abondante paix.
-    oration: Seigneur Jésus Christ, toi qui étendis les bras sur la croix pour sauver tous les hommes, donne-nous de te plaire en chacun de nos actes pour faire connaître au monde l’œuvre de ton amour. Toi qui vis et règnes pour les siècles des siècles. Amen.
+    oration: Seigneur Jésus Christ, toi qui étendis les bras sur la croix pour sauver tous les hommes, donne-nous de te plaire en chacun de nos actes pour faire connaître au monde l’œuvre de ton amour. {conclusion:son}
 vespers:
   hymn:
   - a-la-mesure-sans-mesure
@@ -208,7 +208,7 @@ vespers:
       – toi qui as fait sortir Lazare de son tombeau,
   oration:
   - |-
-    Écoute, Seigneur, la voix de ton Église en prière, pardonne-lui, crée en elle un cœur pur : qu’elle soit généreuse à te servir et toujours plus sûre de toi.
+    Écoute, Seigneur, la voix de ton Église en prière, pardonne-lui, crée en elle un cœur pur : qu’elle soit généreuse à te servir et toujours plus sûre de toi. {conclusion:christ}
 mass:
 - massType: DAY_MASS
   readingParts:
@@ -237,13 +237,13 @@ mass:
         L’Esprit Saint, lui aussi,
         nous l’atteste dans l’Écriture,
         car, après avoir dit :
-        %Voici quelle sera l’Alliance
-        que j’établirai avec eux
-        quand ces jours-là seront passés%,
+        >%Voici quelle sera l’Alliance
+        >que j’établirai avec eux
+        >quand ces jours-là seront passés%,
         le Seigneur dit :
-        %Quand je leur donnerai mes lois,
-        je les inscrirai sur leurs cœurs et dans leur pensée
-        et je ne me rappellerai plus leurs péchés ni leurs fautes%.
+        >%Quand je leur donnerai mes lois,
+        >je les inscrirai sur leurs cœurs et dans leur pensée
+        >et je ne me rappellerai plus leurs péchés ni leurs fautes%.
         Or, quand le pardon est accordé,
         on n’offre plus le sacrifice pour le péché.
     - biblicalRef: 2S 7, 4-17
@@ -253,63 +253,63 @@ mass:
         « Je te susciterai dans ta descendance un successeur, et je rendrai stable sa royauté »
       content: |-
         Cette nuit-là,
-        la parole du Seigneur fut adressée à Nathan :
-         « Va dire à mon serviteur David :
-        Ainsi parle le Seigneur :
-        Est-ce toi qui me bâtiras une maison
-        pour que j’y habite ?
-         Depuis le jour où j’ai fait monter d’Égypte les fils d’Israël
-        et jusqu’à ce jour,
-        je n’ai jamais habité dans une maison ;
-        j’ai été comme un voyageur,
-        sous la tente qui était ma demeure.
-         Pendant tout le temps où j’étais comme un voyageur
-        parmi tous les fils d’Israël,
-        ai-je demandé à un seul des juges
-        que j’avais institués pasteurs de mon peuple Israël :
-        “Pourquoi ne m’avez-vous pas bâti
-        une maison de cèdre ?”
+        >la parole du Seigneur fut adressée à Nathan :
+        >« Va dire à mon serviteur David :
+        >Ainsi parle le Seigneur :
+        >Est-ce toi qui me bâtiras une maison
+        >pour que j’y habite ?
+        >Depuis le jour où j’ai fait monter d’Égypte les fils d’Israël
+        >et jusqu’à ce jour,
+        >je n’ai jamais habité dans une maison ;
+        >j’ai été comme un voyageur,
+        >sous la tente qui était ma demeure.
+        >Pendant tout le temps où j’étais comme un voyageur
+        >parmi tous les fils d’Israël,
+        >ai-je demandé à un seul des juges
+        >que j’avais institués pasteurs de mon peuple Israël :
+        >>“Pourquoi ne m’avez-vous pas bâti
+        >>une maison de cèdre ?”
 
-        Tu diras donc à mon serviteur David :
-        Ainsi parle le Seigneur de l’univers :
-        C’est moi qui t’ai pris au pâturage,
-        derrière le troupeau,
-        pour que tu sois le chef de mon peuple Israël.
-         J’ai été avec toi partout où tu es allé,
-        j’ai abattu devant toi tous tes ennemis.
-        Je t’ai fait un nom aussi grand
-        que celui des plus grands de la terre.
-         Je fixerai en ce lieu mon peuple Israël, je l’y planterai,
-        il s’y établira et ne tremblera plus,
-        et les méchants ne viendront plus l’humilier,
-        comme ils l’ont fait autrefois,
-         depuis le jour où j’ai institué des juges
-        pour conduire mon peuple Israël.
-        Oui, je t’ai accordé la tranquillité
-        en te délivrant de tous tes ennemis.
+        >Tu diras donc à mon serviteur David :
+        >Ainsi parle le Seigneur de l’univers :
+        >C’est moi qui t’ai pris au pâturage,
+        >derrière le troupeau,
+        >pour que tu sois le chef de mon peuple Israël.
+        >J’ai été avec toi partout où tu es allé,
+        >j’ai abattu devant toi tous tes ennemis.
+        >Je t’ai fait un nom aussi grand
+        >que celui des plus grands de la terre.
+        >Je fixerai en ce lieu mon peuple Israël, je l’y planterai,
+        >il s’y établira et ne tremblera plus,
+        >et les méchants ne viendront plus l’humilier,
+        >comme ils l’ont fait autrefois,
+        >depuis le jour où j’ai institué des juges
+        >pour conduire mon peuple Israël.
+        >Oui, je t’ai accordé la tranquillité
+        >en te délivrant de tous tes ennemis.
 
-        Le Seigneur t’annonce
-        qu’il te fera lui-même une maison.
-         Quand tes jours seront accomplis
-        et que tu reposeras auprès de tes pères,
-        je te susciterai dans ta descendance un successeur,
-        qui naîtra de toi,
-        et je rendrai stable sa royauté.
-         C’est lui qui bâtira une maison pour mon nom,
-        et je rendrai stable pour toujours son trône royal.
-         Moi, je serai pour lui un père ;
-        et lui sera pour moi un fils.
-        S’il fait le mal,
-        je le corrigerai avec le bâton, à la manière humaine,
-        je le frapperai comme font les hommes.
-         Mais ma fidélité ne lui sera pas retirée,
-        comme je l’ai retirée à Saül
-        que j’ai écarté de devant toi.
-         Ta maison et ta royauté subsisteront toujours devant moi,
-        ton trône sera stable pour toujours. »
+        >Le Seigneur t’annonce
+        >qu’il te fera lui-même une maison.
+        >Quand tes jours seront accomplis
+        >et que tu reposeras auprès de tes pères,
+        >je te susciterai dans ta descendance un successeur,
+        >qui naîtra de toi,
+        >et je rendrai stable sa royauté.
+        >C’est lui qui bâtira une maison pour mon nom,
+        >et je rendrai stable pour toujours son trône royal.
+        >Moi, je serai pour lui un père ;
+        >et lui sera pour moi un fils.
+        >S’il fait le mal,
+        >je le corrigerai avec le bâton, à la manière humaine,
+        >je le frapperai comme font les hommes.
+        >Mais ma fidélité ne lui sera pas retirée,
+        >comme je l’ai retirée à Saül
+        >que j’ai écarté de devant toi.
+        >Ta maison et ta royauté subsisteront toujours devant moi,
+        >ton trône sera stable pour toujours. »
 
         Toutes ces paroles, toute cette vision,
-        Nathan les rapporta fidèlement à David.
+        >Nathan les rapporta fidèlement à David.
   - partType: PSALM
     partContents:
     - biblicalRef: Ps 109 (110), 1, 2, 3, 4
@@ -380,72 +380,72 @@ mass:
         et toute la foule était près de la mer, sur le rivage.
         Il leur enseignait beaucoup de choses en paraboles,
         et dans son enseignement il leur disait :
-        « Écoutez ! Voici que le semeur sortit pour semer.
-        Comme il semait,
-        du grain est tombé au bord du chemin ;
-        les oiseaux sont venus et ils ont tout mangé.
-        Du grain est tombé aussi sur du sol pierreux,
-        où il n’avait pas beaucoup de terre ;
-        il a levé aussitôt,
-        parce que la terre était peu profonde ;
-        et lorsque le soleil s’est levé, ce grain a brûlé
-        et, faute de racines, il a séché.
-        Du grain est tombé aussi dans les ronces,
-        les ronces ont poussé, l’ont étouffé,
-        et il n’a pas donné de fruit.
-        Mais d’autres grains sont tombés dans la bonne terre ;
-        ils ont donné du fruit
-        en poussant et en se développant,
-        et ils ont produit
-        trente, soixante, cent, pour un. »
+        >« Écoutez ! Voici que le semeur sortit pour semer.
+        >Comme il semait,
+        >du grain est tombé au bord du chemin ;
+        >les oiseaux sont venus et ils ont tout mangé.
+        >Du grain est tombé aussi sur du sol pierreux,
+        >où il n’avait pas beaucoup de terre ;
+        >il a levé aussitôt,
+        >parce que la terre était peu profonde ;
+        >et lorsque le soleil s’est levé, ce grain a brûlé
+        >et, faute de racines, il a séché.
+        >Du grain est tombé aussi dans les ronces,
+        >les ronces ont poussé, l’ont étouffé,
+        >et il n’a pas donné de fruit.
+        >Mais d’autres grains sont tombés dans la bonne terre ;
+        >ils ont donné du fruit
+        >en poussant et en se développant,
+        >et ils ont produit
+        >trente, soixante, cent, pour un. »
 
         Et Jésus disait :
-        « Celui qui a des oreilles pour entendre,
-        qu’il entende ! »
+        >« Celui qui a des oreilles pour entendre,
+        >qu’il entende ! »
 
         Quand il resta seul,
         ceux qui étaient autour de lui avec les Douze
         l’interrogeaient sur les paraboles.
         Il leur disait :
-        « C’est à vous qu’est donné
-        le mystère du royaume de Dieu ;
-        mais à ceux qui sont dehors,
-        tout se présente sous forme de paraboles.
-        Et ainsi, comme dit le prophète :
-        %Ils auront beau regarder de tous leurs yeux,
-        ils ne verront pas ;
-        ils auront beau écouter de toutes leurs oreilles,
-        ils ne comprendront pas ;
-        sinon ils se convertiraient
-        et recevraient le pardon.% »
+        >« C’est à vous qu’est donné
+        >le mystère du royaume de Dieu ;
+        >mais à ceux qui sont dehors,
+        >tout se présente sous forme de paraboles.
+        >Et ainsi, comme dit le prophète :
+        >>%Ils auront beau regarder de tous leurs yeux,
+        >>ils ne verront pas ;
+        >>ils auront beau écouter de toutes leurs oreilles,
+        >>ils ne comprendront pas ;
+        >>sinon ils se convertiraient
+        >>et recevraient le pardon.% »
 
         Il leur dit encore :
-        « Vous ne saisissez pas cette parabole ?
-        Alors, comment comprendrez-vous toutes les paraboles ?
-        Le semeur sème la Parole.
-        Il y a ceux qui sont au bord du chemin
-        où la Parole est semée :
-        quand ils l’entendent,
-        Satan vient aussitôt
-        et enlève la Parole semée en eux.
-        Et de même, il y a ceux qui ont reçu la semence
-        dans les endroits pierreux :
-        ceux-là, quand ils entendent la Parole,
-        ils la reçoivent aussitôt avec joie ;
-        mais ils n’ont pas en eux de racine,
-        ce sont les gens d’un moment ;
-        que vienne la détresse ou la persécution à cause de la Parole,
-        ils trébuchent aussitôt.
-        Et il y en a d’autres qui ont reçu la semence dans les ronces :
-        ceux-ci entendent la Parole,
-        mais les soucis du monde, la séduction de la richesse
-        et toutes les autres convoitises
-        les envahissent et étouffent la Parole,
-        qui ne donne pas de fruit.
-        Et il y a ceux qui ont reçu la semence dans la bonne terre :
-        ceux-là entendent la Parole, ils l’accueillent,
-        et ils portent du fruit :
-        trente, soixante, cent, pour un. »
+        >« Vous ne saisissez pas cette parabole ?
+        >Alors, comment comprendrez-vous toutes les paraboles ?
+        >Le semeur sème la Parole.
+        >Il y a ceux qui sont au bord du chemin
+        >où la Parole est semée :
+        >quand ils l’entendent,
+        >Satan vient aussitôt
+        >et enlève la Parole semée en eux.
+        >Et de même, il y a ceux qui ont reçu la semence
+        >dans les endroits pierreux :
+        >ceux-là, quand ils entendent la Parole,
+        >ils la reçoivent aussitôt avec joie ;
+        >mais ils n’ont pas en eux de racine,
+        >ce sont les gens d’un moment ;
+        >que vienne la détresse ou la persécution à cause de la Parole,
+        >ils trébuchent aussitôt.
+        >Et il y en a d’autres qui ont reçu la semence dans les ronces :
+        >ceux-ci entendent la Parole,
+        >mais les soucis du monde, la séduction de la richesse
+        >et toutes les autres convoitises
+        >les envahissent et étouffent la Parole,
+        >qui ne donne pas de fruit.
+        >Et il y a ceux qui ont reçu la semence dans la bonne terre :
+        >ceux-là entendent la Parole, ils l’accueillent,
+        >et ils portent du fruit :
+        >trente, soixante, cent, pour un. »
   prefaceList:
   - common_preface_1
   - common_preface_2
